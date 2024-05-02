@@ -4,20 +4,26 @@
 3) Limiter les actions utilisateur au strict minimum de façon à 
 
 ## Cas d'utilisation
+
 ```mermaid
 %%{init: {"theme": "base"}}%%
-usecase Main as "Utilisateur Consulte Profil" {
+usecase ConsulteProfil as "Utilisateur Consulte Profil"
+usecase EffectueRecherche as "Utilisateur Effectue une Recherche"
+
+ConsulteProfil {
   - Accéder au profil
   - Voir les informations
   - Modifier les paramètres
 }
 
-usecase Second as "Utilisateur Effectue une Recherche" {
+EffectueRecherche {
   - Saisir la requête
   - Lancer la recherche
   - Afficher les résultats
 }
 
-Main --> Second : Effectue une recherche
-Second --> Main : Affiche les résultats
+ConsulteProfil --> EffectueRecherche : Effectue une recherche
+EffectueRecherche --> ConsulteProfil : Affiche les résultats
 
+
+```
