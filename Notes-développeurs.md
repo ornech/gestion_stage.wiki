@@ -20,8 +20,8 @@ Utilisez TOUJOURS les "Labels"
 ## Les branches git
 1) Branche "master est vérrouillée en lecture seul. Aucun PUSH ne sera accepter
 2) :+1: Toutes les nouvelles fonctionnalités et améliorations doivent être développées sur la branche DEV.
-3) Utilisez les pull requests sur la branche DEV pour intégrer les fonctionnalités et les correctifs
+3) Utilisez les "pull requests" sur la branche DEV pour demander une validation des fonctionnalités et les correctifs que vous avez developpé et testé.
 
 > :warning: **REGLE ABSOLUE :**  
-> Avant de commencer quoi que ce soit (même boire un café), créez une branche à partir de la branche DEV qui porte le nom de l'issue ou de la tâche sur laquelle vous travailez
+> Avant de commencer quoi que ce soit (même boire un café), créez une branche à partir de la branche DEV qui porte le nom de l'issue ou de la tâche sur laquelle vous travaillez.
 
