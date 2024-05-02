@@ -5,25 +5,3 @@
 
 ## Cas d'utilisation
 
-```mermaid
-%%{init: {"theme": "base"}}%%
-usecase ConsulteProfil as "Utilisateur Consulte Profil"
-usecase EffectueRecherche as "Utilisateur Effectue une Recherche"
-
-ConsulteProfil {
-  - Accéder au profil
-  - Voir les informations
-  - Modifier les paramètres
-}
-
-EffectueRecherche {
-  - Saisir la requête
-  - Lancer la recherche
-  - Afficher les résultats
-}
-
-ConsulteProfil --> EffectueRecherche : Effectue une recherche
-EffectueRecherche --> ConsulteProfil : Affiche les résultats
-
-
-```
