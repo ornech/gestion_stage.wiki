@@ -1,6 +1,6 @@
 # Description du projet
 1) Application web capable de réaliser un suivi des étudiants quant à leur recherche de stage.
-2) Valoriser l'information au maximum:
+2) Unique point d'entré pour les étudiants uant à la démarche de recherche de stage afin de valoriser et renouveller l'information au maximum:
    - Entreprises qui ont déjà pris un ou des stagiaires (qui et quand).
    - Entreprises où une candidature a été envoyée (qui et quand).
    - Contact au sein des entreprises
