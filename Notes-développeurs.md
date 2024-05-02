@@ -18,9 +18,9 @@ Utilisez TOUJOURS les "Labels"
 3) Soyez clair et concis dans votre description
 
 ## Règles sur les "branches"
-1) Branche "master est vérrouillée en lecture seul. Aucun PUSH ne sera accepter
-2) :+1: Toutes les nouvelles fonctionnalités et améliorations doivent être développées sur la branche DEV.
-3) Utilisez les "pull requests" sur la branche DEV pour demander une validation des fonctionnalités et les correctifs que vous avez developpé et testé.
+1) Branche "master est vérrouillée en lecture seul. Aucun PUSH ne sera accepté
+2) :+1: Toutes les nouvelles fonctionnalités et améliorations devront être développées à partir de la branche DEV.
+3) Utilisez les "pull requests" sur la branche DEV pour demander une validation de la fonctionnalitée et correctif que vous avez developpé et testé.
 
 > :warning: **REGLE ABSOLUE :**  
 > Avant de commencer quoi que ce soit (même boire un café), créez une branche à partir de la branche DEV qui porte le nom de l'issue ou de la tâche sur laquelle vous travaillez.
