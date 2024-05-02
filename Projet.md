@@ -5,6 +5,7 @@
 
 ## Cas d'utilisation
 ```mermaid
+%%{init: {"theme": "base"}}%%
 usecase Main as "Utilisateur Consulte Profil" {
   - Accéder au profil
   - Voir les informations
@@ -19,3 +20,4 @@ usecase Second as "Utilisateur Effectue une Recherche" {
 
 Main --> Second : Effectue une recherche
 Second --> Main : Affiche les résultats
+
