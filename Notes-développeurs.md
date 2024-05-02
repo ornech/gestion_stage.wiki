@@ -10,14 +10,14 @@ Configuration git -> (voir la doc)
 
 # Règles d'utilisation
 
-## Les "Issues"
+## Règles sur les "Issues"
 Les "issues" ou prôblemes sont utilisée pour suivre les tâches, les bugs, les demandes ou tout autre élément qui nécessite un suivi dans le projet.
 1) Le but d'un issue "validé" se concrétise par la création d'une branche qui portera le nom de l'issue.
 Utilisez TOUJOURS les "Labels"
 2) Utilisez TOUJOURS un préfix pour nommer votre issue. Par exeme [DB] xxxx , si votre issues est en lien avec la base de données, ou [FIX] s'il s'agit d'une correction à apparter
 3) Soyez clair et concis dans votre description
 
-## Les branches git
+## Règles sur les "branches"
 1) Branche "master est vérrouillée en lecture seul. Aucun PUSH ne sera accepter
 2) :+1: Toutes les nouvelles fonctionnalités et améliorations doivent être développées sur la branche DEV.
 3) Utilisez les "pull requests" sur la branche DEV pour demander une validation des fonctionnalités et les correctifs que vous avez developpé et testé.
