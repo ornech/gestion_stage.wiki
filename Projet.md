@@ -9,4 +9,4 @@ Fichier source [DIA](https://github.com/ornech/gestion_stage/raw/master/uml/Usec
 
 # Diagramme de séquence
 ## Validation candidature
-![image](https://github.com/ornech/gestion_stage/assets/101867500/7b1fe073-340a-49be-aff5-3ae1a75c8a74)
+![image](https://github.com/ornech/gestion_stage/assets/101867500/7385ad63-615d-4331-8cde-660be07d7431)
