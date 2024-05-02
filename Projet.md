@@ -3,7 +3,7 @@
 2) Valoriser au maximum l'information disponible.
 3) Limiter les actions utilisateur au strict minimum de façon à 
 
-## Cas d'utilisation "Etudiant"
+## Diagramme de cas d'utilisation "Etudiant"
 ![image](https://github.com/ornech/gestion_stage/assets/101867500/f9874357-0e72-4910-b1bd-f59e233d4b16)
 
-## Cas d'utilisation "Professeur"
+## Diagramme de cas d'utilisation "Professeur"
