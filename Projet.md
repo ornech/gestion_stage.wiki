@@ -11,3 +11,21 @@ Fichier source [DIA](https://github.com/ornech/gestion_stage/raw/master/uml/Usec
 ## Validation candidature
 [Code source](http://www.plantuml.com/plantuml/uml/VP9HJiCm38RVSmghBpnnWJsWYJ4GRmWathF634jPKjdExi1HTevT3AVLrfQDISjQDxy_st-o5FMiPHUTywrcXkEFba0-ANY1vXmrhZCTjTJLhUO5BM-BJHKzFitsraaPEoR1dZ26ZNDRpgM3DyujYXI1WB3taO9NoWbQdq9zBumE02Qjt3zObGMyO_kDR0k2JmBHmyQB1VRBAHqFA7sU3K9xhsWvDRQ70KQQSOu7AL6zMcgby8dRomDE0HUDZ0CjO9MJcjWWTtZ-N5CcgZ-rNzDNvbq_i80KXeZG3fYX-QYm6es0BelG9WxKgwvyU192umZG51xA37pDcT6T2bednYs9yjZHRT7alERAwS2V_n_mXTi31gFWp0FQtNPXKksPKXsyErsn0PY2gyijxR_UzLy0)
 ![image](https://github.com/ornech/gestion_stage/assets/101867500/7385ad63-615d-4331-8cde-660be07d7431)
+
+
+
+``` plantuml
+@startuml
+class Car {
+  - make: string
+  - model: string
+  + drive()
+  + stop()
+}
+class Engine {
+  + start()
+  + stop()
+}
+Car *- Engine
+@enduml
+```
