@@ -35,10 +35,10 @@ class Profil {
     $stmt = $this->conn->prepare($query);
 
     // $stmt: C'est l'objet de la requête préparée (statement) sur lequel vous travaillez. Il est créé à partir de la méthode prepare() sur un objet de connexion PDO.
-    // bindParam(): C'est une méthode de l'objet de requête préparée qui lie des valeurs de paramètres à des marqueurs de paramètres dans la requête SQL. Cela signifie qu'elle associe une valeur à un paramètre de la requête SQL.
-    // ':idProfil': C'est le nom du marqueur de paramètre dans votre requête SQL. Il correspond à la chaîne :idProfil dans votre requête SQL.
-    // $idProfil: C'est la valeur que vous associez au marqueur de paramètre. Dans ce cas, il s'agit de la valeur de l'identifiant du profil que vous avez extrait de la session de l'utilisateur et stockée dans la variable $idProfil.
-    // PDO::PARAM_INT: C'est un paramètre optionnel qui indique le type de données du paramètre
+    // bindParam(): C'est une méthode qui associe une variable à un "paramètre nommé" de la requête SQL.
+    // ':idProfil': C'est le nom du "marqueur de paramètre" utiliser dans  la requête SQL. 
+    // $idProfil: Est la valeur que l'on associe au "marqueur de paramètre".
+    // PDO::PARAM_INT: C'est un paramètre optionnel qui indique le type de données du paramètre est un INT
     $stmt->bindParam(':idProfil', $idProfil, PDO::PARAM_INT);
     $stmt->execute();
     // Retournez directement le résultat au lieu de le stocker dans une variable intermédiaire
