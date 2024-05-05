@@ -51,8 +51,8 @@ class Profil {
     $stmt->execute();
 
     // Renvoi directement le résultat
-    // PDO::FETCH_OBJ : retourne un objet dont les noms des propriétés correspondent aux noms des colonnes de
-    // la table SQL ainsi que les valeurs correspondantes
+    // PDO::FETCH_OBJ : retourne un objet dont les noms des propriétés correspondent aux noms des colonnes
+    // de la table SQL ainsi que les valeurs correspondantes
     // https://www.php.net/manual/fr/pdostatement.fetch.php
     return $stmt->fetch(PDO::FETCH_OBJ);
   }
