@@ -1,3 +1,9 @@
+## Les modèles
+1) Les modèles sont stockés dans le répertoire "modele" à la racine du projet contient.
+2) Les modèles sont uniquement chargés de construire les réquêtes SQL et de les transmettre via PDO au serveur SQL.
+3) Chaque fichier php de ce dossier contient une classe qui permet de réaliser un CRUD
+
+## Exemple commenté
 La classe contient des paramètres utile aux différentes méthode de la classe 
  - $conn qui correspond à un objet PDO qui ouvre une connection avec le serveur de base de données. $conn est défini dans le fichier config/db_connection.php
  - $table_name fait référence à la table sur laquelle on va exécuter nos requêtes SQL
@@ -15,11 +21,6 @@ class Profil {
   }
 
 ```
-
-## Les modèles
-1) Les modèles sont stockés dans le répertoire "modele" à la racine du projet contient.
-2) Les modèles sont uniquement chargés de construire les réquêtes SQL et de les transmettre via PDO au serveur SQL.
-3) Les modèles devraient contenir les méthodes pour réaliser un CRUD
 
 ```php
   public function read_profil() {
