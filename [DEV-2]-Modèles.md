@@ -21,7 +21,7 @@ class Profil {
   }
 
 ```
-
+**Code commenté de la Methode read_profil()**
 ```php
   public function read_profil() {
 ```
