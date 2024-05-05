@@ -3,7 +3,7 @@
 2) Les modèles sont uniquement chargés de construire les réquêtes SQL et de les transmettre via PDO au serveur SQL.
 3) Chaque fichier php de ce dossier contient une classe qui permet de réaliser un CRUD
 
-## Exemple commenté
+### Exemple commenté
 La classe contient des paramètres utile aux différentes méthode de la classe 
  - $conn qui correspond à un objet PDO qui ouvre une connection avec le serveur de base de données. $conn est défini dans le fichier config/db_connection.php
  - $table_name fait référence à la table sur laquelle on va exécuter nos requêtes SQL
