@@ -47,8 +47,11 @@ if (isset($_SESSION['statut']) && $_SESSION['statut'] === 'Professeur') {
 }
 ```
 
+```PHP
+
 ```
-```
+
+
 ```
 ```
 ```
