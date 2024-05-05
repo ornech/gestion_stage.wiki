@@ -22,6 +22,7 @@ class Profil {
 
 ```
 **Code commenté de la Methode read_profil()**
+Déclaration de la méthode read_profil. ```public``` indique que la méthode read_profil sera accessible depuis l'extérieur de la classe.
 ```php
   public function read_profil() {
 ```
