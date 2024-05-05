@@ -27,7 +27,7 @@ class Profil {
     // Construction de la requête SQL
     // ($this->table_name) fait référence à une propriété de la classe actuelle
     // $this fait référence à l'instance de la classe.
-    // :idProfil est un "marqueur de paramètre nommé" de PDO. Il est utilisé dans la requête SQL à la place de $idProfil par bindParam.
+    // :idProfil est un "marqueur de paramètre nommé" utilisé par bindParam() de PDO
     // voir https://www.php.net/manual/fr/pdostatement.bindparam.php
     $query = "SELECT * FROM " . $this->table_name . " WHERE id = :idProfil";
 
