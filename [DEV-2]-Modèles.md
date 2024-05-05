@@ -24,39 +24,44 @@ class Profil {
 
 ```php
   public function read_profil() {
-    // Récupère et stocke 'userID' de la super globale $_SESSION
-    // voir https://www.php.net/manual/fr/reserved.variables.session.php
+```
+Récupère et stocke 'userID' de la super globale $_SESSION
+voir https://www.php.net/manual/fr/reserved.variables.session.php
+```php
     $idProfil = $_SESSION['userID'];
-
-    // Construction de la requête SQL
-    // ($this->table_name) fait référence à une propriété de la classe actuelle
-    // $this fait référence à l'instance de la classe.
-    // :idProfil est un "marqueur de paramètre nommé" utilisé par bindParam() de PDO
-    // voir https://www.php.net/manual/fr/pdostatement.bindparam.php
+```
+**Construction de la requête SQL**
+($this->table_name) fait référence à une propriété de la classe actuelle  
+$this fait référence à l'instance de la classe.  
+:idProfil est un "marqueur de paramètre nommé" utilisé par bindParam() de PDO  
+voir https://www.php.net/manual/fr/pdostatement.bindparam.php  
+```php
     $query = "SELECT * FROM " . $this->table_name . " WHERE id = :idProfil";
-
-    // $stmt: Objet créé à partir de la méthode prepare() de PDO.
-    // voir https://www.php.net/manual/fr/pdo.prepare.php
+```
+$stmt: Objet créé à partir de la méthode prepare() de PDO.  
+voir https://www.php.net/manual/fr/pdo.prepare.php
+```php
     $stmt = $this->conn->prepare($query);
+```
 
-
-    // bindParam(): C'est une méthode qui associe une variable à un "paramètre nommé" de la requête SQL.
-    // ':idProfil': C'est le nom du "marqueur de paramètre" utiliser dans $query. 
-    // $idProfil: Est la valeur que l'on associe à :idProfil.
-    // PDO::PARAM_INT: Paramètre optionnel qui indique le type de données, INT pour ce cas
+bindParam(): C'est une méthode qui associe une variable à un "paramètre nommé" de la requête SQL.
+':idProfil': C'est le nom du "marqueur de paramètre" utiliser dans $query. 
+$idProfil: Est la valeur que l'on associe à :idProfil.
+PDO::PARAM_INT: Paramètre optionnel qui indique le type de données, INT pour ce cas
+```php
     $stmt->bindParam(':idProfil', $idProfil, PDO::PARAM_INT);
+```
 
-    // Exécute une requête préparé
-    // https://www.php.net/manual/fr/pdostatement.execute.php
+**Exécute une requête préparé**
+https://www.php.net/manual/fr/pdostatement.execute.php
+```php
     $stmt->execute();
-
-    // Renvoi directement le résultat
-    // PDO::FETCH_OBJ : retourne un objet dont les noms des propriétés correspondent aux noms des colonnes
-    // de la table SQL ainsi que les valeurs correspondantes
-    // https://www.php.net/manual/fr/pdostatement.fetch.php
+```
+Renvoi directement le résultat
+PDO::FETCH_OBJ : retourne un objet dont les noms des propriétés correspondent aux noms des colonnes de la table SQL ainsi que les valeurs correspondantes.  
+voir https://www.php.net/manual/fr/pdostatement.fetch.php
+```php
     return $stmt->fetch(PDO::FETCH_OBJ);
   }
-
-
 ```
 
