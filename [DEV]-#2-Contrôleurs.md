@@ -1,11 +1,16 @@
-Les controleurs sont utilisés pour récupérer et traiter des données en provenance des formulaires.
+**Rôle**
+Le contrôleur agit comme un intermédiaire entre une vue et un modèle
+
+Un contrôleur à une double focntion:
+ - Ils sont utilisés pour récupérer et traiter des données en provenance d'un formulaire.
+ - Ils instancient les classes présentes dans les modèles
 
 On utilisera les controleurs comme destination d'un formulaire:
 ```HTML
 <form action="../controller/create_user.php" method="post">
 ```
 
-Structure de base:
+**Exemple commenté**
 ```php
 <?php
 // Démarre une session
