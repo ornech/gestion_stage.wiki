@@ -4,11 +4,7 @@ Le router.php joue un rôle centrale dans la gestion des requêtes entrantes et 
 
 **Principe**  
 La fonction ```router``` est responsable du mécanisme de routage de l'application. C'est à dire qu'elle redirige l'utilisateur vers les fichiers PHP appropriés en fonction des paramètres reçus dans l'URL. Ce mécanisme permet de contrôler quelle vue ou quelle fonctionnalité doit être affichée.  
-
-> Exemple1 : monserveur.local/router.php?page=page1  
-> Exemple2 : monserveur.local/router.php?page=page2  
-> Exemple3 : monserveur.local/router.php?page=page3  
-
+  
 ```php
 function router($page, $conn) {
   switch ($page) {
@@ -46,6 +42,10 @@ function router($page, $conn) {
 Si c'est le cas, $page est défini à $_GET['page']; sinon, il est défini à 'accueil'. Cela signifie que la page à afficher est déterminée par le paramètre 'page' dans la chaîne de requête URL. Si aucun paramètre 'page' n'est fourni, la page par défaut sera 'accueil'.
 
 6) Enfin, la fonction ```router``` est appelée avec ```$page``` et $conn comme arguments. Cela affichera la page appropriée en fonction de la valeur du paramètre 'page' de l'URL.
+
+> **Exemple1** : monserveur.local/router.php?page=recherche  
+> **Exemple2** : monserveur.local/router.php?page=profil  
+> **Exemple3** : monserveur.local/router.php?page=fiche_entreprise
 
 **Les différents ```case```**  
 Notez qu'une pages
