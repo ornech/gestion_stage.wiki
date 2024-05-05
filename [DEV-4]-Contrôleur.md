@@ -55,3 +55,6 @@ if(isset($_POST['submit'])) {
 }
 ?>
 ```
+
+> NOTE IMPORTANTE   
+> Dans certains cas, l'instanciation se fait directement dans le fichier router.php. C'est du cas par cas. Si cela est possible, il faudra favoriser les instanciations depuis un controleur. 
