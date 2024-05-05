@@ -34,7 +34,7 @@ class Profil {
     // Prépare la requête SQL en utilisant la connexion "conn" à la base de données.
     $stmt = $this->conn->prepare($query);
 
-    // $stmt: C'est l'objet de la requête préparée (statement) sur lequel vous travaillez. Il est créé à partir de la méthode prepare() sur un objet de connexion PDO.
+    // $stmt: Objet créé à partir de la méthode prepare() de PDO.
     // bindParam(): C'est une méthode qui associe une variable à un "paramètre nommé" de la requête SQL.
     // ':idProfil': C'est le nom du "marqueur de paramètre" utiliser dans  la requête SQL. 
     // $idProfil: Est la valeur que l'on associe au "marqueur de paramètre".
