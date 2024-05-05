@@ -41,8 +41,14 @@ class Profil {
     // $idProfil: Est la valeur que l'on associe au "marqueur de paramètre".
     // PDO::PARAM_INT: C'est un paramètre optionnel qui indique le type de données du paramètre est un INT
     $stmt->bindParam(':idProfil', $idProfil, PDO::PARAM_INT);
+
+    // Exécute une requête préparé
+    // https://www.php.net/manual/fr/pdostatement.execute.php
     $stmt->execute();
-    // Retournez directement le résultat au lieu de le stocker dans une variable intermédiaire
+
+    // Retournez directement le résultat
+    // PDO::FETCH_OBJ : retourne un objet dont les noms des propriétés correspondent aux noms des colonnes  de la table SQL
+    // https://www.php.net/manual/fr/pdostatement.fetch.php
     return $stmt->fetch(PDO::FETCH_OBJ);
   }
 
