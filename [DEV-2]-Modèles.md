@@ -25,7 +25,7 @@ class Profil {
 ```php
   public function read_profil() {
 ```
-Récupère et stocke 'userID' de la super globale $_SESSION
+Récupère et stocke 'userID' de la super globale $_SESSION  
 voir https://www.php.net/manual/fr/reserved.variables.session.php
 ```php
     $idProfil = $_SESSION['userID'];
@@ -52,8 +52,8 @@ PDO::PARAM_INT: Paramètre optionnel qui indique le type de données, INT pour c
     $stmt->bindParam(':idProfil', $idProfil, PDO::PARAM_INT);
 ```
 
-**Exécute une requête préparé**
-https://www.php.net/manual/fr/pdostatement.execute.php
+**Exécute une requête préparé**  
+voir https://www.php.net/manual/fr/pdostatement.execute.php
 ```php
     $stmt->execute();
 ```
