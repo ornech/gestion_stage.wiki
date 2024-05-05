@@ -5,9 +5,9 @@ Le router.php joue un rôle centrale dans la gestion des requêtes entrantes et 
 **Principe**  
 La fonction ```router``` est responsable du mécanisme de routage de l'application. C'est à dire qu'elle redirige l'utilisateur vers les fichiers PHP appropriés en fonction des paramètres reçus dans l'URL. Ce mécanisme permet de contrôler quelle vue ou quelle fonctionnalité doit être affichée.  
 
-> Exemple1 : monserveur.local/router.php?page=page1
-> Exemple2 : monserveur.local/router.php?page=page2
-> Exemple3 : monserveur.local/router.php?page=page3
+> Exemple1 : monserveur.local/router.php?page=page1  
+> Exemple2 : monserveur.local/router.php?page=page2  
+> Exemple3 : monserveur.local/router.php?page=page3  
 
 ```php
 function router($page, $conn) {
