@@ -33,7 +33,21 @@ function router($page, $conn) {
 
 4) Si ```$page``` contient une valeur non définit par un ```case```, le fichier 'vues/vue_erreur.php' sera inclus. C'est le cas par défaut, et et une page d'erreur.
 
-5) Après la définition de la fonction ```router```, la variable ```$page``` est définie. Elle utilise l'opérateur ternaire pour vérifier si ```$_GET['page']``` est défini. Si c'est le cas, $page est défini à $_GET['page']; sinon, il est défini à 'accueil'. Cela signifie que la page à afficher est déterminée par le paramètre 'page' dans la chaîne de requête URL. Si aucun paramètre 'page' n'est fourni, la page par défaut sera 'accueil'.
+5) Après la définition de la fonction ```router```, la variable ```$page``` est définie. Elle utilise l'opérateur ternaire pour vérifier si ```$_GET['page']``` est défini. 
+> Note: Un opérateur ternaire simplifie la définition d'une variable si elle est en lien avec une condition:
+>
+>// Exemple d'utilisation pour l'opérateur ternaire
+>$action = (empty($_POST['action'])) ? 'default' : $_POST['action'];
+
+>// La ligne ci-dessus est identique à la condition suivante :
+>if (empty($_POST['action'])) {
+>   $action = 'default';
+>} else {
+>   $action = $_POST['action'];
+>}
+
+
+Si c'est le cas, $page est défini à $_GET['page']; sinon, il est défini à 'accueil'. Cela signifie que la page à afficher est déterminée par le paramètre 'page' dans la chaîne de requête URL. Si aucun paramètre 'page' n'est fourni, la page par défaut sera 'accueil'.
 
 6) Enfin, la fonction ```router``` est appelée avec ```$page``` et $conn comme arguments. Cela affichera la page appropriée en fonction de la valeur du paramètre 'page' de l'URL.
 
