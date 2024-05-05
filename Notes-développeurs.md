@@ -1,4 +1,8 @@
 # Explication de l'architecture MCV du projet
+La classe contient des paramètres utile aux différentes méthode de la classe 
+ - $conn qui correspond à un objet PDO qui ouvre une connection avec le serveur de base de données. $conn est défini dans le fichier config/db_connection.php
+ - $table_name fait référence à la table sur laquelle on va exécuter nos requêtes SQL
+ - D'autres paramatres utiles aux différentes méthode de la classe
 
 ```php
 
