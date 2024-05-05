@@ -31,10 +31,11 @@ class Profil {
     // voir https://www.php.net/manual/fr/pdostatement.bindparam.php
     $query = "SELECT * FROM " . $this->table_name . " WHERE id = :idProfil";
 
-    // Prépare la requête SQL en utilisant la connexion "conn" à la base de données.
+    // $stmt: Objet créé à partir de la méthode prepare() de PDO.
+    // voir https://www.php.net/manual/fr/pdo.prepare.php
     $stmt = $this->conn->prepare($query);
 
-    // $stmt: Objet créé à partir de la méthode prepare() de PDO.
+
     // bindParam(): C'est une méthode qui associe une variable à un "paramètre nommé" de la requête SQL.
     // ':idProfil': C'est le nom du "marqueur de paramètre" utiliser dans  la requête SQL. 
     // $idProfil: Est la valeur que l'on associe au "marqueur de paramètre".
