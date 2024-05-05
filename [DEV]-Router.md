@@ -1,6 +1,42 @@
 **Role**  
 Le router.php joue un rôle centrale dans la gestion des requêtes entrantes et le routage vers les différentes vues et fonctionnalités de l'application.
 
+
+**Principe**  
+Ce code PHP définit le mécanisme de routage pour l'application
+
+```php
+function router($page, $conn) {
+  switch ($page) {
+    case 'accueil':
+      include 'vues/accueil.php';
+      break;
+
+    default:
+      include 'vues/vue_erreur.php'; // Page d'accueil par défaut
+      break;
+    }
+  }
+
+  // Récupérer la page demandée depuis l'URL ou d'autres paramètres de requête
+  $page = isset($_GET['page']) ? $_GET['page'] : 'accueil';
+
+  // Appeler la fonction de routage pour afficher la vue appropriée
+
+  router($page, $conn); // Passer $conn en paramètre
+```
+1) La fonction ```router``` prend deux paramètres : ```$page``` et ```$conn```. ```$page``` est censé être le nom de la page à afficher, et $conn est l'objet de connexion à la base de données.
+
+2) À l'intérieur de la fonction ```router```, une instruction ```switch``` est utilisée pour déterminer quelle page afficher en fonction de la valeur de ```$page```.
+
+3) Si ```$page``` est égale à 'accueil', le fichier 'vues/accueil.php' est inclus. C'est la page d'accueil de l'application.
+
+4) Si ```$page``` contient une valeur non définit par un ```case```, le fichier 'vues/vue_erreur.php' sera inclus. C'est le cas par défaut, et et une page d'erreur.
+
+5) Après la définition de la fonction ```router```, la variable ```$page``` est définie. Elle utilise l'opérateur ternaire pour vérifier si ```$_GET['page']``` est défini. Si c'est le cas, $page est défini à $_GET['page']; sinon, il est défini à 'accueil'. Cela signifie que la page à afficher est déterminée par le paramètre 'page' dans la chaîne de requête URL. Si aucun paramètre 'page' n'est fourni, la page par défaut sera 'accueil'.
+
+6) Enfin, la fonction ```router``` est appelée avec ```$page``` et $conn comme arguments. Cela affichera la page appropriée en fonction de la valeur du paramètre 'page' de l'URL.
+
 **Code dommenté**  
 Démarre une nouvelle session ou reprend une session existante. 
 ```php
