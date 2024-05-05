@@ -48,7 +48,25 @@ Si c'est le cas, $page est défini à $_GET['page']; sinon, il est défini à 'a
 > **Exemple3** : monserveur.local/router.php?page=fiche_entreprise
 
 **Les différents ```case```**  
-Notez qu'une pages
+Notez qu'une
+
+```php
+    case 'fiche_entreprise':
+      include_once 'model/Entreprise.php';
+      // Instancier le modèle Entreprise
+      $entrepriseModel = new Entreprise($conn);
+      // Récupérer l'ID de l'entreprise depuis l'URL
+      $idEntreprise = isset($_GET['idEntreprise']) ? $_GET['idEntreprise'] : null;
+      // Charger les détails de l'entreprise en fonction de l'ID
+      $ficheEntreprise = $entrepriseModel->read_fiche($idEntreprise);
+      // Inclure la vue pour afficher les détails de l'entreprise
+      include 'vues/vue_fiche_entreprises.php';
+      break;
+```
+Ce cas permet de récupérer un second paramètre ```idEntreprise```  via l'URL  
+> Voici l'url qui permet de récupérer les détails de l'entreprise qui possède l'id 1  
+> monserveur.local/router.php?page=fiche_entreprise&**idEntreprise=1**  
+
 
 **Autres parties du code dommenté**  
 Démarre une nouvelle session ou reprend une session existante. 
@@ -94,14 +112,5 @@ if (isset($_SESSION['statut']) && $_SESSION['statut'] === 'Professeur') {
   include 'vues/navbar_etu.php';
   //echo "Bienvenue sur la page étudiant";
 }
-```
-
-```PHP
-
-```
-
-
-```
-```
 ```
 
