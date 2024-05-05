@@ -49,7 +49,7 @@ Si c'est le cas, $page est défini à $_GET['page']; sinon, il est défini à 'a
 > **Exemple3** : monserveur.local/router.php?page=fiche_entreprise
 
 **Les différents ```case```**  
-Notez qu'une
+Notez qu'un case peut receptionner d'autre paramètre. 
 
 ```php
     case 'fiche_entreprise':
