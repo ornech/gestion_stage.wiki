@@ -64,4 +64,15 @@ voir https://www.php.net/manual/fr/pdostatement.fetch.php
     return $stmt->fetch(PDO::FETCH_OBJ);
   }
 ```
-
+**Methode read_profil() complète**
+```PHP
+  public function read_profil() {
+    $idProfil = $_SESSION['userID'];
+    $query = "SELECT * FROM " . $this->table_name . " WHERE id = :idProfil";
+    $stmt = $this->conn->prepare($query);
+    $stmt->bindParam(':idProfil', $idProfil, PDO::PARAM_INT);
+    $stmt->execute();
+    // Retournez directement le résultat au lieu de le stocker dans une variable intermédiaire
+    return $stmt->fetch(PDO::FETCH_OBJ);
+  }
+```
