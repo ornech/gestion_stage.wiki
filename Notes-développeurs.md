@@ -3,8 +3,9 @@
 ```php
 
 class Profil {
-  private $variable1;
-  public $variable2;
+  private $conn;
+  private $table_name = "User";
+  ...
 
   public function __construct($db){
     $this->conn = $db;
@@ -19,8 +20,18 @@ class Profil {
 
 ```php
   public function read_profil() {
+    // Récupère et stocke 'userID' de la super globale $_SESSION
+    // voir https://www.php.net/manual/fr/reserved.variables.session.php
     $idProfil = $_SESSION['userID'];
+
+    // Construction de la requête SQL
+    // ($this->table_name) fait référence à une propriété de la classe actuelle
+    // $this fait référence à l'instance de la classe.
+    // :idProfil est un marqueur de paramètre nommé. Il est utilisé dans la requête SQL à la place de $idProfil pour éviter des problemes sécurité et de syntaxe.
+    // voir https://www.php.net/manual/fr/pdostatement.bindparam.php
     $query = "SELECT * FROM " . $this->table_name . " WHERE id = :idProfil";
+
+
     $stmt = $this->conn->prepare($query);
     $stmt->bindParam(':idProfil', $idProfil, PDO::PARAM_INT);
     $stmt->execute();
