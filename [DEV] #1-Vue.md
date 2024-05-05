@@ -15,7 +15,7 @@ Notez que le paramètre action pointe vers un controlleur. De cette manière les
 ...
 ```
 **Exemple 2**  
-Notez que cette vue utilise un tableau $Profil qui n'est pas présent dans ce code. Ce tableau à été créer par le router.php (voir la page router)
+Notez que cette vue utilise un tableau $Profil qui n'est pas déclaré dans ce fichier. Ce tableau à été défini dans le fichier router.php (voir la page router)
 ```HTML
 <?php
 require_once 'config/auth.php';
