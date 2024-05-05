@@ -14,7 +14,7 @@ Une vue est un fichier php qui contient une portion de code HTML visible par un 
 ...
 ```
 **Exemple 2**  
-Notez que cette vue reçoit un tableau $Profil et que l'on peut s'en servir pour former ces données avec du code HTML
+Notez que cette vue utilise un tableau $Profil qui n'est pas présent dans ce code. Ce tableau à été créer par le router.php (voir la page router)
 ```HTML
 <?php
 require_once 'config/auth.php';
