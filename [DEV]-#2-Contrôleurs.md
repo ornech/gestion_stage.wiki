@@ -3,7 +3,7 @@ Les controleurs sont utilisés pour récupérer et traiter des données en prove
 On utilisera les controleurs comme destination d'un formulaire:
 ```HTML
 <form action="../controller/create_user.php" method="post">
-``
+```
 
 Structure de base:
 ```php
