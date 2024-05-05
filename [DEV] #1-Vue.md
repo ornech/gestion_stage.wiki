@@ -1,1 +1,41 @@
 **Role** 
+Une vue est un fichier php qui contient une portion de code HTML visible par un utlisateur à un instant t. 
+
+**Exemple 1** 
+```HTML
+<H2> Création profil </H2>
+
+<form action="../controller/create_user.php" method="post">
+  <label for="nom">Nom :</label>
+  <input type="text" id="nom" name="nom" required><br><br>
+
+  <label for="prenom">Prénom :</label>
+  <input type="text" id="prenom" name="prenom" required><br><br>
+...
+```
+**Exemple 2**  
+Notez que cette vue reçoit un tableau $Profil et que l'on peut s'en servir pour former ces données avec du code HTML
+```HTML
+<?php
+require_once 'config/auth.php';
+?>
+<H2> Mon profil </H2>
+<?php
+    // Vérifier si les détails du profil sont disponibles
+    if($Profil) {
+        // Afficher les détails du profil
+?>
+        <p><strong>Nom:</strong> <?= $Profil->nom ?></p>
+        <p><strong>Prénom:</strong> <?= $Profil->prenom ?></p>
+        <p><strong>Mail:</strong> <?= $Profil->email ?></p>
+        <p><strong>Statut:</strong> <?= $Profil->statut ?></p>
+        <p><strong>Promotion:</strong> <?= $Profil->promo ?></p>
+<?php
+  } else {
+  // Si aucune entreprise n'a été trouvée, afficher un message d'erreur
+  echo "<p>Aucun profil trouvé avec cet identifiant.</p>";
+  }
+?>
+```
+
+
