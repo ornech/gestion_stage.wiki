@@ -1,5 +1,10 @@
 Les controleurs sont utilisés pour récupérer et traiter des données en provenance des formulaires.
 
+On utilisera les controleurs comme destination d'un formulaire:
+```HTML
+<form action="../controller/create_user.php" method="post">
+``
+
 Structure de base:
 ```php
 <?php
@@ -28,16 +33,17 @@ if(isset($_POST['submit'])) {
   $profil = new Profil($conn);
 
   // Appel de la méthode  de l'objet Profil
+  
   if ($profil->create_user($nom,$prenom,$email,$telephone,$promo,$login,$password,$statut)) {
-    // Redirection vers la page de détails de l'entreprise après la mise à jour
+    // Redirection vers la page de gestion des utilisateur après création de l'utilisateur
     header("Location: ../router.php?page=gestion_etu");
     exit();
   } else {
-    // Afficher un message d'erreur en cas d'échec de la mise à jour
+    // Afficher un message d'erreur en cas d'échec
     echo "Une erreur s'est produite.";
   }
 } else {
-  // Rediriger vers une page d'erreur si le formulaire n'a pas été soumis
+  // Rediriger vers une page d'erreur si le formulaire n'a pas été soumis, c'est à dire si $_POST['submit'] n'a pas été reçu
   // header("Location: vue_erreur.php");
   echo "<BR>Erreur ... ";
   exit();
