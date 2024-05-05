@@ -43,7 +43,7 @@ class Profil {
     // bindParam(): C'est une méthode qui associe une variable à un "paramètre nommé" de la requête SQL.
     // ':idProfil': C'est le nom du "marqueur de paramètre" utiliser dans $query. 
     // $idProfil: Est la valeur que l'on associe à :idProfil.
-    // PDO::PARAM_INT: C'est un paramètre optionnel qui indique le type de données du paramètre est un INT
+    // PDO::PARAM_INT: Paramètre optionnel qui indique le type de données, INT pour ce cas
     $stmt->bindParam(':idProfil', $idProfil, PDO::PARAM_INT);
 
     // Exécute une requête préparé
