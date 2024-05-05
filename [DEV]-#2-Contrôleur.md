@@ -1,9 +1,9 @@
-**Rôle**
-Le contrôleur agit comme un intermédiaire entre une vue et un modèle
+**Rôle**  
+Le contrôleur agit comme un intermédiaire entre une vue et un modèle.  
 
-Un contrôleur à une double focntion:
- - Ils sont utilisés pour récupérer et traiter des données en provenance d'un formulaire.
- - Ils instancient les classes présentes dans les modèles
+Un contrôleur à une double fonction:
+ - Il est utilisé pour récupérer et traiter des données en provenance d'un formulaire.
+ - Il instancie Une classes présentes dans les modèles
 
 On utilisera les controleurs comme destination d'un formulaire:
 ```HTML
@@ -25,9 +25,9 @@ require_once '../config/db_connection.php';
 // Inclus le model ou la classe Profil est définie
 require_once '../model/Profil.php';
 
-// Vérifie si le formulaire a été soumis
+// Vérifie si le bouton de 'submit' du formulaire a été cliqué
 if(isset($_POST['submit'])) {
-  // Récupération des données du formulaire
+  // Récupération des données du formulaire 
   $nom = $_POST['nom'];
   $prenom = $_POST['prenom'];
   ...
@@ -38,7 +38,7 @@ if(isset($_POST['submit'])) {
   $profil = new Profil($conn);
 
   // Appel de la méthode  de l'objet Profil
-  
+  // Transmet les données récupérées à la méthode create_user de l'instance $profil
   if ($profil->create_user($nom,$prenom,$email,$telephone,$promo,$login,$password,$statut)) {
     // Redirection vers la page de gestion des utilisateur après création de l'utilisateur
     header("Location: ../router.php?page=gestion_etu");
