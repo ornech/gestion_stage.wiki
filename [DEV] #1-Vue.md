@@ -2,6 +2,7 @@
 Une vue est un fichier php qui contient une portion de code HTML visible par un utlisateur à un instant t. 
 
 **Exemple 1** 
+Notez que le paramètre action pointe vers un controlleur. De cette manière les données du formulaire seront traitées par celui-ci.
 ```HTML
 <H2> Création profil </H2>
 
