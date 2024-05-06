@@ -21,7 +21,21 @@ class Profil {
   }
 
 ```
-**Déclaration commenté de la Methode ```read_profil()```**  
+
+**Methode read_profil() complète**
+```PHP
+  public function read_profil() {
+    $idProfil = $_SESSION['userID'];
+    $query = "SELECT * FROM " . $this->table_name . " WHERE id = :idProfil";
+    $stmt = $this->conn->prepare($query);
+    $stmt->bindParam(':idProfil', $idProfil, PDO::PARAM_INT);
+    $stmt->execute();
+    // Retournez directement le résultat au lieu de le stocker dans une variable intermédiaire
+    return $stmt->fetch(PDO::FETCH_OBJ);
+  }
+```
+
+**Methode ```read_profil()``` commentée**  
 ```public``` indique que la méthode read_profil sera accessible depuis l'extérieur de la classe.
 ```php
   public function read_profil() {
@@ -68,15 +82,3 @@ voir https://www.php.net/manual/fr/pdostatement.execute.php
  - ```PDO::FETCH_OBJ``` : retourne un objet dont les noms des propriétés correspondent aux noms des colonnes de la table SQL ainsi que les valeurs correspondantes.  
 voir https://www.php.net/manual/fr/pdostatement.fetch.php
 
-**Methode read_profil() complète**
-```PHP
-  public function read_profil() {
-    $idProfil = $_SESSION['userID'];
-    $query = "SELECT * FROM " . $this->table_name . " WHERE id = :idProfil";
-    $stmt = $this->conn->prepare($query);
-    $stmt->bindParam(':idProfil', $idProfil, PDO::PARAM_INT);
-    $stmt->execute();
-    // Retournez directement le résultat au lieu de le stocker dans une variable intermédiaire
-    return $stmt->fetch(PDO::FETCH_OBJ);
-  }
-```
