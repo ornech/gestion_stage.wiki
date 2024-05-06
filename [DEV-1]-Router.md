@@ -64,9 +64,9 @@ Notez qu'un case peut receptionner d'autre paramètre.
       include 'vues/vue_fiche_entreprises.php';
       break;
 ```
-Ce cas permet de récupérer un second paramètre ```idEntreprise```  via l'URL  et de le transmettre à la fonctionnalité ```fiche_entreprise```
-Voici l'url qui permet de prendre en charge la fonctionnalité qui affiche les détails de l'entreprise en lui transmettant un paramètre suplémentaire ```idEntreprise``` qui vaut 1:  
-> monserveur.local/router.php?page=fiche_entreprise&**idEntreprise=1**  
+Ce cas permet de récupérer un second paramètre ```idEntreprise```  via l'URL  et de le transmettre à la méthode ```read_fiche``` (voir les modèles).  
+En somme l'url qui permet de prendre en charge la fonctionnalité qui affiche les détails d'une 'entreprise et de lui transmettant un paramètre suplémentaire ```idEntreprise``` aurait cette forme:  
+monserveur.local/router.php?page=fiche_entreprise&**idEntreprise=1**  
 
 > Notez que  ```$idEntreprise``` est réutilisé dans ```$ficheEntreprise = $entrepriseModel->read_fiche($idEntreprise);```
 
