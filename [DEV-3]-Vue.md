@@ -38,6 +38,6 @@ require_once 'config/auth.php';
   }
 ?>
 ```
-Pour cette exemple la méthode qui à généré la requête doit renvoyé un objet ```$Profil``` qui devrait contenir les nom, prénom, email, etc ... C'est pour cela que l'on peut utiliser ```<?= $Profil->nom ?>``` dans cette vue pour accéder à la valeur ```nom``` de l'objet ```Profil```.
+Pour cet exemple la méthode qui à généré la requête devra renvoyer un objet ```$Profil``` qui contiendra les nom, prénom, email, etc ... C'est pour cette raison que l'on peut utiliser ```<?= $Profil->nom ?>``` dans cette vue pour accéder à la valeur ```nom``` de l'objet ```Profil```.
 
 
