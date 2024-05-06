@@ -41,7 +41,8 @@ Ajoutez au fichier C:\Windows\System32\drivers\etc\hosts
     </Directory>
 </VirtualHost>
 ```
-
+> IMPORTANT  
+> Votre répertoire de travail sera maintenant C:\xampp\htdocs\gestage  
 
 
 **Configuration Mariadb**  
