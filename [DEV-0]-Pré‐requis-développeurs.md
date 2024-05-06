@@ -2,7 +2,7 @@
 2. Un serveur SQL (Mariadb)
 3. Un client GIT
 
- ## Configuration serveur HTTP
+## Configuration serveur HTTP
 
 Exemple de configuration vhost sous Linux:  
  - /etc/apache2/sites-enabled/gestage.conf
@@ -49,7 +49,7 @@ Exemple de configuration vhost sous Linux:
  * Redémarrez le serveur Apache depuis le panneau de configuration XAMPP. V
  * Vérrifiez depuis un navigateur que l'URL gestage.local soit accessible.
 
-## Configuration Mariadb
+## Configuration Mariadb
 Créez et configurez une base de donnéer comme suit:
 $host = "localhost"  
 $db_name = "gestion_stage"  
@@ -58,7 +58,7 @@ $password = "admin"
 > NOTE  
 > Evitez de changer ces paramètres afin que les autres développeurs s'appuient sur cette configuration de test.
 
-## Configuration git
+## Configuration git
 Pour Windows téléchargez https://desktop.github.com/
 
 Pour rappel:  
@@ -75,7 +75,7 @@ Un commit est un instané de votre arborescence depuis un répertoire précis (l
 > Si vous récupérez une branche distante existante en local, votre branche local sera écrasée. Ne faite JAMAIS de ```fetch``` sur une branche en cours de développement. Vous perdrez également votre travail.
 
 Aide mémoire :  
-Cliquez sur les différentes zones; Remisé, Espace de travail, dépot local, dépôt distant pour voir les actions possibles.    
+Cliquez sur les différentes zones; Remisé, Espace de travail, dépot local, dépôt distant pour visualiser les actions possibles.    
 https://ndpsoftware.com/git-cheatsheet.html
 
 Aide-mémoire GitHub:    
@@ -84,7 +84,7 @@ https://training.github.com/downloads/fr/github-git-cheat-sheet.pdf
 Documentation complète en Français:  
 https://git-scm.com/book/fr/v2
 
-## Bootstrap  
+## Bootstrap
 Se familiariser avec [Bootstrap](https://getbootstrap.com/)
  - Formgroup
  - Navbar
