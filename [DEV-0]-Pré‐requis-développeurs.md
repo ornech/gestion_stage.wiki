@@ -60,8 +60,17 @@ $password = "admin"
 
 **Configuration git**  
 Pour Windows téléchargez https://desktop.github.com/
+> Règles concernant les commits:  
+> 1) Les commit seront toujours réalisés sur une branche dédiée à correspondant à un ```issue```
+> 2) Chaque commit sera passera par une "Pull request", c'est à dire une vérification
+> 3) Ne fait pas de commit de la branche dev.
+> 4) Considérez la branche dev comme étant la base de travail là plus à jour. C'est à dire que vous pouvez faire un "Fetch" (récupérer) quotidiennement sans que cela pose problème.
 
-**Bootstrap**
+> :warning: IMPORTANT:  
+> Si vous récupérez la branche dev distante, votre branche dev local sera automatiquement écrasée. Vous devez donc impérativement travaillez sur une autre branche que la branche dev pour ne pas perdre votre travail.
+
+
+**Bootstrap**  
 Se familiariser avec [Bootstrap](https://getbootstrap.com/)
  - Formgroup
  - Navbar
