@@ -29,19 +29,19 @@ function router($page, $conn) {
 
 2) À l'intérieur de la fonction ```router```, une instruction ```switch``` est utilisée pour déterminer quelle page afficher en fonction de la valeur de ```$page```.
 
-3) Si ```$page``` est égale à 'accueil', le fichier 'vues/accueil.php' est inclus. C'est la page d'accueil de l'application.
+3) Si ```$page``` est égale à 'accueil', le fichier 'vues/accueil.php' est inclus.
 
-4) Si ```$page``` contient une valeur non définit par un ```case```, le fichier 'vues/vue_erreur.php' sera inclus. C'est le cas par défaut, et et une page d'erreur.
+4) Si ```$page``` contient une valeur non définit par un ```case```, le fichier 'vues/vue_erreur.php' sera inclus.  
 
-5) Après la fonction ```router```, la variable ```$page``` est définie à partir de l'opérateur ternaire ```?``` afin de vérifier si ```$_GET['page']``` à été reçu.
-> Note: Un opérateur ternaire ```?``` permet de réaliser une opération d'assignation conditionnelle en une seule ligne:
-> Si la condition avant le ```?``` est vraie, l'expression juste après le ```?``` est utilisée comme résultat ; sinon, l'expression après les ```:``` sera utilisée comme résultat.
+5) Après la fonction ```router```, la variable ```$page``` est définie à partir de l'opérateur ternaire ```?``` . Il permet de vérifier si ```$_GET['page']``` à été reçu et d'assigner une valeur différente à $page si ce n'est pas le cas.
+> Note: Un opérateur ternaire ```?```   
+>> Permet de réaliser une opération d'assignation conditionnelle en une seule ligne:  
+> Si la condition avant le ```?``` est vraie, l'expression juste après le ```?``` est utilisée comme résultat ; sinon, l'expression après les ```:``` sera utilisée comme résultat.  
 > Cele evite de faire un if(...){..}else{...}
 
+Donc pour cet exemple si une valeur est définit dans la super-globale ```$_GET['page']```, elle sera assignée à ```$page``` ; sinon, ```$page``` prendra la valeur ```accueil```. Cela signifie que le code afficher est déterminé par la valeur contenu dans le paramètre 'page' reçu depuis l'URL. 
 
-Si c'est le cas, $page est défini à $_GET['page']; sinon, il est défini à 'accueil'. Cela signifie que la page à afficher est déterminée par le paramètre 'page' dans la chaîne de requête URL. Si aucun paramètre 'page' n'est fourni, la page par défaut sera 'accueil'.
-
-6) Enfin, la fonction ```router``` est appelée avec ```$page``` et $conn comme arguments. Cela affichera la page appropriée en fonction de la valeur du paramètre 'page' de l'URL.
+6) Enfin, la fonction ```router``` est appelée avec ```$page``` et $conn comme arguments. Cela affichera la page appropriée en fonction de la valeur du paramètre 'page' comme on vient de le voir.
 
 > **Exemple1** : monserveur.local/router.php?page=recherche  
 > **Exemple2** : monserveur.local/router.php?page=profil  
