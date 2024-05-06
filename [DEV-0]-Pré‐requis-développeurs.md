@@ -62,17 +62,17 @@ $password = "admin"
 Pour Windows téléchargez https://desktop.github.com/
 
 Pour rappel:  
-Un commit est une instané de votre arborescence depuis un répertoire précis de votre disque dure. Faire un commit, revient prendre une photo de votre arborescence à un instant t. Si vous basculer d'une branche à l'autre, vous chargerez une arborescence tel quelle étaient lors du dernier commit de la branche en question. Ceci concerne également le contenu des fichiers.  
+Un commit est un instané de votre arborescence depuis un répertoire précis (le dépôt local). Faire un commit, revient prendre une photo de votre arborescence à un instant t. Si vous basculer d'une branche à l'autre, vous chargerez une arborescence tel qu'elle étaient lors du dernier commit de la branche en question. Ceci concerne également le contenu des fichiers.  
 
 > Règles concernant les commits:  
 > 1) Les commit seront toujours réalisés sur une branche dédiée à correspondant à un ```issue```
 > 2) Chaque commit sera passera par une "Pull request", c'est à dire une vérification
-> 3) Ne fait pas de commit de la branche dev.
-> 4) Considérez la branche ```dev``` comme étant la base de travail la plus à jour. Vous devriez pouvoir faire un "Fetch all" (récupérer toutes les branches) quotidiennement sans que cela pose problème.
+> 3) Ne fait pas de commit de la branche ```DEV```.
+> 4) Considérez la branche ```DEV``` comme étant la base de travail la plus à jour. Vous devriez pouvoir faire un "Fetch all" (récupérer toutes les branches) quotidiennement sans que cela pose problème.
 
 > :warning: IMPORTANT:  
-> Si vous récupérez la branche ```dev``` distante, votre branche dev local sera automatiquement écrasée. Vous devez donc impérativement travaillez sur une autre branche que la branche dev pour ne pas perdre votre travail.
-> Si vous récupérez une branche distante existante en local, votre branche local sera écrasée. Ne faite JAMAIS de ```fetch``` sur une branche en cours de développement. Vous perdrez automatiquement votre travail
+> Si vous récupérez la branche ```dev``` distante, votre branche ```dev``` local sera automatiquement écrasée. Vous devez donc impérativement travaillez sur une autre branche pour ne pas perdre votre travail.
+> Si vous récupérez une branche distante existante en local, votre branche local sera écrasée. Ne faite JAMAIS de ```fetch``` sur une branche en cours de développement. Vous perdrez également votre travail.
 
 
 **Bootstrap**  
