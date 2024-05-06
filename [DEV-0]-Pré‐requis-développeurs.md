@@ -5,7 +5,9 @@
 **Configuration serveur HTTP**  
  -> Virtualhost (gestage.localhost)
 
-Exemple de configuration du fichier /etc/apache2/sites-enabled/gestage.conf sous Linux
+Exemple de configuration vhost:  
+ - /etc/apache2/sites-enabled/gestage.conf sous Linux
+
 ``` BASH
 <VirtualHost *:80>
     ServerName gestage.localhost
@@ -17,9 +19,39 @@ Exemple de configuration du fichier /etc/apache2/sites-enabled/gestage.conf sous
     </Directory>
 </VirtualHost>
 ```
+Pour xamps:  
+Ajoutez au fichier C:\Windows\System32\drivers\etc\hosts
+``` BASH
+127.0.0.1 gestage.localhost
+```
+* Ouvrez le panneau de configuration XAMPP et démarrez le serveur Apache.
+* Ouvrez le fichier de configuration Apache C :\xampp\apache\conf\httpd.conf. 
+* Faites défiler vers le bas jusqu'à la section intitulée ```# Virtual Hostss```. 
+* Décommentez la ligne suivante en supprimant le # au début de la ligne : ```#Include conf/extra/httpd-vhosts.conf``` 
+* Enregistrez les modifications dans le fichier ```httpd.conf``` et fermez-le. 
+* Ouvrez le fichier de configuration de l'hôte virtuel xampp\apache\conf\extra\httpd-vhosts.conf. 
+* Ajoutez une nouvelle entrée d'hôte virtuel au bas du fichier. 
+```
+<VirtualHost *:80>
+    ServerName example.local
+    DocumentRoot "C:\xampp\htdocs\gestage"
+    <Directory "C:\xampp\htdocs\gestage">
+        AllowOverride All
+        Require all granted
+    </Directory>
+</VirtualHost>
+```
+
+
 
 **Configuration Mariadb**  
+Créez et configurez une base de donnéer comme suit:
+$host = "localhost";
+$db_name = "gestion_stage";
+$username = "admin";
+$password = "admin";
 
-sans objet  
-Configuration git -> (voir la doc)
+**Configuration git**  
+Pour Windows récupérez https://desktop.github.com/
+
 
