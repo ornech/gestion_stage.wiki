@@ -23,12 +23,12 @@ Exemple de configuration vhost sous Linux:
 * Ouvrez le fichier de configuration Apache C :\xampp\apache\conf\httpd.conf. 
 * Faites défiler vers le bas jusqu'à la section intitulée ```# Virtual Hostss```. 
 * Décommentez la ligne suivante en supprimant le # au début de la ligne : ```#Include conf/extra/httpd-vhosts.conf``` 
-* Enregistrez les modifications dans le fichier ```httpd.conf``` et fermez-le. 
+* Enregistrez les modifications dans le fichier ```httpd.conf```. 
 * Ouvrez le fichier de configuration de l'hôte virtuel xampp\apache\conf\extra\httpd-vhosts.conf. 
-* Ajoutez une nouvelle entrée d'hôte virtuel au bas du fichier. 
+* Ajoutez un nouveau hôte virtuel. 
 ```
 <VirtualHost *:80>
-    ServerName example.local
+    ServerName gestage.local
     DocumentRoot "C:\xampp\htdocs\gestage"
     <Directory "C:\xampp\htdocs\gestage">
         AllowOverride All
@@ -43,11 +43,11 @@ Exemple de configuration vhost sous Linux:
  * Ouvrez le fichier hosts C :\Windows\System32\drivers\etc\hosts.
  * Ajoutez une nouvelle entrée au bas du fichier pour mapper le nom d'hote à votre IP locale.
 ``` BASH
-127.0.0.1 gestage.localhost
+127.0.0.1 gestage.local
 ```
  * Enregistrez les modifications apportées au fichier hosts et fermez-le. 
  * Redémarrez le serveur Apache depuis le panneau de configuration XAMPP. V
- * Vérrifiez depuis un navigateur Web que gestage.localhost soit accessible.
+ * Vérrifiez depuis un navigateur que l'URL gestage.local soit accessible.
 
 **Configuration Mariadb**  
 Créez et configurez une base de donnéer comme suit:
@@ -57,6 +57,6 @@ $username = "admin";
 $password = "admin";
 
 **Configuration git**  
-Pour Windows récupérez https://desktop.github.com/
+Pour Windows téléchargez https://desktop.github.com/
 
 
