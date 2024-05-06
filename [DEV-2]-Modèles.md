@@ -22,7 +22,7 @@ class Profil {
 
 ```
 
-**Methode read_profil() complète**
+**Methode ```read_profil()``` complète**
 ```PHP
   public function read_profil() {
     $idProfil = $_SESSION['userID'];
@@ -36,23 +36,24 @@ class Profil {
 ```
 
 **Methode ```read_profil()``` commentée**  
-```public``` indique que la méthode read_profil sera accessible depuis l'extérieur de la classe.
 ```php
   public function read_profil() {
 ```
-Récupère et stocke 'userID' de la super globale $_SESSION  
-voir https://www.php.net/manual/fr/reserved.variables.session.php
+```public``` indique que la méthode read_profil sera accessible depuis l'extérieur de la classe.
+
 ```php
     $idProfil = $_SESSION['userID'];
 ```
-**Construction de la requête SQL**  
-voir https://www.php.net/manual/fr/pdostatement.bindparam.php  
+Récupère et stocke 'userID' de la super globale $_SESSION  
+voir https://www.php.net/manual/fr/reserved.variables.session.php
+
 ```php
     $query = "SELECT * FROM " . $this->table_name . " WHERE id = :idProfil";
 ```
-
+Construction de la requête SQL 
  - ```$this->table_name``` fait référence à la propriété ```table_name``` de la classe actuelle  
  - ```:idProfil``` est un "marqueur de paramètre nommé" utilisé par bindParam() de PDO  
+voir https://www.php.net/manual/fr/pdostatement.bindparam.php  
 
 ```php
     $stmt = $this->conn->prepare($query);
