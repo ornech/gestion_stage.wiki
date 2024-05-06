@@ -65,10 +65,10 @@ Notez qu'un case peut receptionner d'autre paramètre.
       break;
 ```
 Ce cas permet de récupérer un second paramètre ```idEntreprise```  via l'URL  et de le transmettre à la méthode ```read_fiche($idEntreprise)``` (**garder bien en tête ce mécanisme quand vous aborderez les modèles**).  
-En somme l'url qui permet de prendre en charge la fonctionnalité qui affiche les détails d'une 'entreprise et de lui transmettant un paramètre suplémentaire ```idEntreprise``` aurait cette forme:  
+En somme l'url qui affiche les détails d'une entreprise précise grace au paramètre  ```idEntreprise``` aurait cette forme:  
 monserveur.local/router.php?page=fiche_entreprise&**idEntreprise=1**  
 
-> Retenez ici que la valeur du paramètre ```idEntreprise``` reçu par l'url est réutilisé dans l'instanciation ```$ficheEntreprise = $entrepriseModel->read_fiche($idEntreprise);```. Bien évidement, il y aura (dans le modèle) une fonction qui génèrera une requête SQL avec ce paramètre pour que cela fonctionne.
+> Retenez ici que la valeur du paramètre ```idEntreprise``` reçu par l'url est réutilisé dans l'instanciation ```$ficheEntreprise = $entrepriseModel->read_fiche($idEntreprise);```. Bien évidement, il y aura (dans le modèle) une fonction qui génèrera une requête SQL avec ce paramètre pour affficher ciblé l'entreprise en question.
 
 
 
