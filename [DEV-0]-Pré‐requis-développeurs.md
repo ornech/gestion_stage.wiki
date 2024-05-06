@@ -3,10 +3,9 @@
 3. Un client GIT
 
 **Configuration serveur HTTP**  
- -> Virtualhost (gestage.localhost)
 
-Exemple de configuration vhost:  
- - /etc/apache2/sites-enabled/gestage.conf sous Linux
+Exemple de configuration vhost sous Linux:  
+ - /etc/apache2/sites-enabled/gestage.conf
 
 ``` BASH
 <VirtualHost *:80>
@@ -19,7 +18,7 @@ Exemple de configuration vhost:
     </Directory>
 </VirtualHost>
 ```
-
+**Pour Xamps sous Windows**  
 * Ouvrez le panneau de configuration XAMPP et démarrez le serveur Apache.
 * Ouvrez le fichier de configuration Apache C :\xampp\apache\conf\httpd.conf. 
 * Faites défiler vers le bas jusqu'à la section intitulée ```# Virtual Hostss```. 
