@@ -51,10 +51,12 @@ Exemple de configuration vhost sous Linux:
 
 **Configuration Mariadb**  
 Créez et configurez une base de donnéer comme suit:
-$host = "localhost";
-$db_name = "gestion_stage";
-$username = "admin";
-$password = "admin";
+$host = "localhost"  
+$db_name = "gestion_stage"  
+$username = "admin"  
+$password = "admin"  
+> NOTE  
+> Evitez de changer ces paramètres afin que les autres développeurs s'appuient sur cette configuration de test.
 
 **Configuration git**  
 Pour Windows téléchargez https://desktop.github.com/
