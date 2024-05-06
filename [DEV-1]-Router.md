@@ -68,7 +68,7 @@ Ce cas permet de récupérer un second paramètre ```idEntreprise```  via l'URL 
 En somme l'url qui affiche les détails d'une entreprise précise grace au paramètre  ```idEntreprise``` aurait cette forme:  
 monserveur.local/router.php?page=fiche_entreprise&**idEntreprise=1**  
 
-> Retenez ici que la valeur du paramètre ```idEntreprise``` reçu par l'url est réutilisé dans l'instanciation ```$ficheEntreprise = $entrepriseModel->read_fiche($idEntreprise);```. Bien évidement, il y aura (dans le modèle) une fonction qui génèrera une requête SQL avec ce paramètre pour affficher ciblé l'entreprise en question.
+> Retenez ici que la valeur du paramètre ```idEntreprise``` reçu par l'url est réutilisé dans l'instanciation ```$ficheEntreprise = $entrepriseModel->read_fiche($idEntreprise);```. Bien évidement, il y aura (dans le modèle) une fonction qui génèrera une requête SQL avec ce paramètre pour cibler l'entreprise en question.
 
 
 
