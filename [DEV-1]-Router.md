@@ -69,7 +69,7 @@ Ce cas permet de récupérer un second paramètre ```idEntreprise```  via l'URL 
 > monserveur.local/router.php?page=fiche_entreprise&**idEntreprise=1**  
 
 
-**Autres parties du code dommenté**  
+**Autres parties du code commenté**  
 Démarre une nouvelle session ou reprend une session existante. 
 ```php
 <?php
