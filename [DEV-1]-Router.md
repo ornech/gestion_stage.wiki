@@ -40,7 +40,9 @@ function router($page, $conn) {
 
 Donc pour cet exemple si une valeur est définit dans la super-globale ```$_GET['page']```, elle sera assignée à ```$page``` ; sinon, ```$page``` prendra la valeur ```accueil```. Cela signifie que le code afficher est déterminé par la valeur contenu dans le paramètre 'page' reçu depuis l'URL. 
 
-6) Enfin, la fonction ```router``` est appelée avec ```$page``` et $conn comme arguments. Cela affichera la page appropriée en fonction de la valeur du paramètre 'page' comme on vient de le voir.
+6) Enfin, la fonction ```router``` est appelée avec ```$page``` et ```$conn``` en arguments. 
+ - ```$page```, pour afficher la fonctionnalité appropriée 
+ - ```$conn```, l'objet qui établit une connexion avec la base de données
 
 > **Exemple1** : monserveur.local/router.php?page=recherche  
 > **Exemple2** : monserveur.local/router.php?page=profil  
@@ -62,7 +64,7 @@ Notez qu'un case peut receptionner d'autre paramètre.
       include 'vues/vue_fiche_entreprises.php';
       break;
 ```
-Ce cas permet de récupérer un second paramètre ```idEntreprise```  via l'URL  
+Ce cas permet de récupérer un second paramètre ```idEntreprise```  via l'URL  et de le transmettre à la fonctionnalité ```fiche_entreprise```
 > Voici l'url qui permet de récupérer les détails de l'entreprise qui possède l'id 1  
 > monserveur.local/router.php?page=fiche_entreprise&**idEntreprise=1**  
 
