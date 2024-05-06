@@ -61,4 +61,9 @@ $password = "admin"
 **Configuration git**  
 Pour Windows téléchargez https://desktop.github.com/
 
-
+**Bootstrap**
+Se familiariser avec [Bootstrap](https://getbootstrap.com/)
+ - Formgroup
+ - Navbar
+ - Button
+ - Alert
