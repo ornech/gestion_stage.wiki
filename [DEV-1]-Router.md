@@ -35,7 +35,7 @@ function router($page, $conn) {
 
 5) Après la fonction ```router```, la variable ```$page``` est définie à partir de l'opérateur ternaire ```?``` . Il permet de vérifier si ```$_GET['page']``` à été reçu et d'assigner une valeur différente à $page si ce n'est pas le cas.
 > Note: Un opérateur ternaire ```?```   
->> Permet de réaliser une opération d'assignation conditionnelle en une seule ligne:  
+> Permet de réaliser une opération d'assignation conditionnelle en une seule ligne:  
 > Si la condition avant le ```?``` est vraie, l'expression juste après le ```?``` est utilisée comme résultat ; sinon, l'expression après les ```:``` sera utilisée comme résultat.  
 > Cele evite de faire un if(...){..}else{...}
 
