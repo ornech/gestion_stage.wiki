@@ -74,7 +74,7 @@ Un commit est un instané de votre arborescence depuis un répertoire précis (l
 > Si vous récupérez la branche ```dev``` distante, votre branche ```dev``` local sera automatiquement écrasée. Vous devez donc impérativement travaillez sur une autre branche pour ne pas perdre votre travail.
 > Si vous récupérez une branche distante existante en local, votre branche local sera écrasée. Ne faite JAMAIS de ```fetch``` sur une branche en cours de développement. Vous perdrez également votre travail.
 
-Aidez-vous de cette aide mémoire :  
+Aide mémoire :  
 Cliquez sur les différentes zones; Remisé, Espace de travail, dépot local, dépôt distant pour voir les actions possibles.    
 https://ndpsoftware.com/git-cheatsheet.html
 
