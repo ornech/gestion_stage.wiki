@@ -19,12 +19,11 @@ function router($page, $conn) {
     }
   }
 
-  // Récupérer la page demandée depuis l'URL ou d'autres paramètres de requête
+  // Récupération de la variable la page 
   $page = isset($_GET['page']) ? $_GET['page'] : 'accueil';
 
-  // Appeler la fonction de routage pour afficher la vue appropriée
-
-  router($page, $conn); // Passer $conn en paramètre
+  // Appel de la fonction de routage pour afficher la fonctionnalité en question
+  router($page, $conn); 
 ```
 1) La fonction ```router``` prend deux paramètres : ```$page``` et ```$conn```. ```$page``` est censé être le nom de la page à afficher, et $conn est l'objet de connexion à la base de données.
 
