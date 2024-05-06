@@ -19,11 +19,7 @@ Exemple de configuration vhost:
     </Directory>
 </VirtualHost>
 ```
-Pour xamps:  
-Ajoutez au fichier C:\Windows\System32\drivers\etc\hosts
-``` BASH
-127.0.0.1 gestage.localhost
-```
+
 * Ouvrez le panneau de configuration XAMPP et démarrez le serveur Apache.
 * Ouvrez le fichier de configuration Apache C :\xampp\apache\conf\httpd.conf. 
 * Faites défiler vers le bas jusqu'à la section intitulée ```# Virtual Hostss```. 
@@ -44,6 +40,15 @@ Ajoutez au fichier C:\Windows\System32\drivers\etc\hosts
 > IMPORTANT  
 > Votre répertoire de travail sera maintenant C:\xampp\htdocs\gestage  
 
+ * Enregistrez les modifications dans le fichier httpd-vhosts.conf et fermez-le.
+ * Ouvrez le fichier hosts C :\Windows\System32\drivers\etc\hosts.
+ * Ajoutez une nouvelle entrée au bas du fichier pour mapper le nom d'hote à votre IP locale.
+``` BASH
+127.0.0.1 gestage.localhost
+```
+ * Enregistrez les modifications apportées au fichier hosts et fermez-le. 
+ * Redémarrez le serveur Apache depuis le panneau de configuration XAMPP. V
+ * Vérrifiez depuis un navigateur Web que gestage.localhost soit accessible.
 
 **Configuration Mariadb**  
 Créez et configurez une base de donnéer comme suit:
