@@ -32,39 +32,42 @@ voir https://www.php.net/manual/fr/reserved.variables.session.php
     $idProfil = $_SESSION['userID'];
 ```
 **Construction de la requête SQL**  
-```($this->table_name)``` fait référence à une propriété de la classe actuelle  
-```$this``` fait référence à l'instance de la classe.  
-```:idProfil``` est un "marqueur de paramètre nommé" utilisé par bindParam() de PDO  
 voir https://www.php.net/manual/fr/pdostatement.bindparam.php  
 ```php
     $query = "SELECT * FROM " . $this->table_name . " WHERE id = :idProfil";
 ```
-$stmt: Objet créé à partir de la méthode prepare() de PDO.  
-voir https://www.php.net/manual/fr/pdo.prepare.php
+
+ - ```$this->table_name``` fait référence à la propriété ```table_name``` de la classe actuelle  
+ - ```:idProfil``` est un "marqueur de paramètre nommé" utilisé par bindParam() de PDO  
+
 ```php
     $stmt = $this->conn->prepare($query);
 ```
+$stmt: Objet instancié à partir de la méthode prepare() de PDO de l'objet conn (connexion à la base de données).  
+voir https://www.php.net/manual/fr/pdo.prepare.php
 
-bindParam(): C'est une méthode qui associe une variable à un "paramètre nommé" de la requête SQL.
-':idProfil': C'est le nom du "marqueur de paramètre" utiliser dans $query. 
-$idProfil: Est la valeur que l'on associe à :idProfil.
-PDO::PARAM_INT: Paramètre optionnel qui indique le type de données, INT pour ce cas
 ```php
     $stmt->bindParam(':idProfil', $idProfil, PDO::PARAM_INT);
 ```
+ - bindParam(): C'est une méthode qui associe une variable à un "paramètre nommé" de la requête SQL.
+ - ':idProfil': C'est le nom du "marqueur de paramètre" utiliser dans $query. 
+ - $idProfil: Est la valeur que l'on associe à :idProfil.
+ - PDO::PARAM_INT: Paramètre optionnel qui indique le type de données, INT pour ce cas
 
-**Exécute une requête préparé**  
-voir https://www.php.net/manual/fr/pdostatement.execute.php
 ```php
     $stmt->execute();
 ```
-Renvoi directement le résultat
-```PDO::FETCH_OBJ``` : retourne un objet dont les noms des propriétés correspondent aux noms des colonnes de la table SQL ainsi que les valeurs correspondantes.  
-voir https://www.php.net/manual/fr/pdostatement.fetch.php
+Exécute une requête préparé  
+voir https://www.php.net/manual/fr/pdostatement.execute.php
+
 ```php
     return $stmt->fetch(PDO::FETCH_OBJ);
   }
 ```
+ - ```return``` renvoi directement le résultat
+ - ```PDO::FETCH_OBJ``` : retourne un objet dont les noms des propriétés correspondent aux noms des colonnes de la table SQL ainsi que les valeurs correspondantes.  
+voir https://www.php.net/manual/fr/pdostatement.fetch.php
+
 **Methode read_profil() complète**
 ```PHP
   public function read_profil() {
