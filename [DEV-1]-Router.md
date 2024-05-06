@@ -34,10 +34,9 @@ function router($page, $conn) {
 4) Si ```$page``` contient une valeur non définit par un ```case```, le fichier 'vues/vue_erreur.php' sera inclus.  
 
 5) Après la fonction ```router```, la variable ```$page``` est définie à partir de l'opérateur ternaire ```?``` . Il permet de vérifier si ```$_GET['page']``` à été reçu et d'assigner une valeur différente à $page si ce n'est pas le cas.
-> Note: Un opérateur ternaire ```?```   
-> Permet de réaliser une opération d'assignation conditionnelle en une seule ligne:  
-> Si la condition avant le ```?``` est vraie, l'expression juste après le ```?``` est utilisée comme résultat ; sinon, l'expression après les ```:``` sera utilisée comme résultat.  
-> Cele evite de faire un if(...){..}else{...}
+> Note: Un opérateur ternaire ```?``` permet de réaliser une opération d'assignation conditionnelle en une seule ligne:  
+> Si la condition avant le ```?``` est vraie, la donnée juste après le ``` ? ``` sera assignée à la variable sinon, la donnée après les ``` : ``` sera utilisée comme valeur à assigner à la variable.  
+> Cela evite de sucharger le cade avec des if(...){..}else{...} à répétition.
 
 Donc pour cet exemple si une valeur est définit dans la super-globale ```$_GET['page']```, elle sera assignée à ```$page``` ; sinon, ```$page``` prendra la valeur ```accueil```. Cela signifie que le code afficher est déterminé par la valeur contenu dans le paramètre 'page' reçu depuis l'URL. 
 
