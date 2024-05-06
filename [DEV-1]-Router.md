@@ -65,8 +65,11 @@ Notez qu'un case peut receptionner d'autre paramètre.
       break;
 ```
 Ce cas permet de récupérer un second paramètre ```idEntreprise```  via l'URL  et de le transmettre à la fonctionnalité ```fiche_entreprise```
-> Voici l'url qui permet de récupérer les détails de l'entreprise qui possède l'id 1  
+Voici l'url qui permet de prendre en charge la fonctionnalité qui affiche les détails de l'entreprise en lui transmettant un paramètre suplémentaire ```idEntreprise``` qui vaut 1:  
 > monserveur.local/router.php?page=fiche_entreprise&**idEntreprise=1**  
+
+> Notez que  ```$idEntreprise``` est réutilisé dans ```$ficheEntreprise = $entrepriseModel->read_fiche($idEntreprise);```
+
 
 
 **Autres parties du code commenté**  
