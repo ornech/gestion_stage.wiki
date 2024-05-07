@@ -24,7 +24,7 @@ git checkout DEV
 git fetch upstream DEV
 git merge upstream/DEV
 ```
-* ```git checkout DEV```: M<et à jour votre branche locale actuelle pour qu'elle corresponde à la branche "DEV".
+* ```git checkout DEV```: Met à jour votre branche locale actuelle pour qu'elle corresponde à la branche "DEV".
 * ```git fetch upstream DEV```: Récupère les dernières modifications de la branche "DEV" du dépôt principal distant et les stocke localement.
 * ```git merge upstream/DEV```: Fusionne les modifications récupérées depuis la branche "DEV" du dépôt principal distant avec votre branche locale "DEV". Cela met à jour votre branche locale avec les derniers changements effectués par d'autres contributeurs.
 
