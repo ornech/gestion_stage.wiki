@@ -1,5 +1,3 @@
-## Procédure de clonage et de travail en équipe sur un dépôt Github
-
 **1. Clonage du dépôt principal**  
 Chaque développeur clone le dépôt principal sur sa machine locale avec la commande suivante :
 
