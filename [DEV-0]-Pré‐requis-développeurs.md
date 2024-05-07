@@ -1,6 +1,12 @@
+| :warning: IMPORTANT          |
+|:---------------------------|
+| L'ensemble de ces technologies sont utilisées dans le projet. Vous devez donc être capable de les manupulier à minima |
+
 1. Un Serveur HTTP (Apache2)
 2. Un serveur SQL (Mariadb)
-3. Un client GIT
+3. Git et GitHub
+4. PHP -> Class, object et PDO
+5. Bootstrap
 
 ## Configuration serveur HTTP
 
@@ -106,4 +112,5 @@ Se familiariser avec [Bootstrap](https://getbootstrap.com/)
  - Alert
 
 Documentation: https://getbootstrap.com/docs/5.3/getting-started/introduction/
+
 
