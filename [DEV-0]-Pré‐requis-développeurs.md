@@ -113,4 +113,5 @@ Se familiariser avec [Bootstrap](https://getbootstrap.com/)
 
 Documentation: https://getbootstrap.com/docs/5.3/getting-started/introduction/
 
-
+> NOTE:  
+> Prenez du temps pour apprendre à manipuler ces différentes technologies; elles sont le coeur de ce projet. 
