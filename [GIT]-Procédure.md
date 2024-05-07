@@ -1,0 +1,57 @@
+## Procédure de clonage et de travail en équipe sur un dépôt Github
+
+**1. Clonage du dépôt principal**  
+Chaque développeur clone le dépôt principal sur sa machine locale avec la commande suivante :
+
+```BASH
+git clone https://github.com/VOTRE_UTILISATEUR/gestion_stage
+```
+Remplacez "VOTRE_UTILISATEUR" par votre nom d'utilisateur Github.
+
+**2. Configuration initiale**  
+Une fois le clonage terminé, chaque développeur ajoute le dépôt principal en tant que remote sous le nom "upstream" en utilisant la commande suivante :
+
+```BASH
+cd gestion_stage
+git remote add upstream https://github.com/ornech/gestion_stage
+```
+
+**3. Synchronisation initiale**  
+Avant de commencer à travailler sur une nouvelle fonctionnalité, chaque développeur synchronise sa branche locale "DEV" avec la branche distante "DEV" en utilisant les commandes suivantes :
+
+```BASH
+git checkout DEV
+git fetch upstream DEV
+git merge upstream/DEV
+```
+
+**4. Création de branches dédiées**  
+Pour chaque tâche, chaque développeur crée une nouvelle branche dédiée en utilisant la commande suivante :
+```BASH
+git checkout -b nom_de_la_branche
+```
+Remplacez "nom_de_la_branche" par un nom descriptif pour la branche.
+
+**5. Travail individuel**  
+Les développeurs travaillent sur leur fonctionnalité ou correctif localement sur leur branche dédiée.
+
+**6. :warning: Synchronisation régulière**  
+Pour éviter les conflits de fusion, les développeurs synchronisent **régulièrement** leur branche locale avec la branche "DEV" en utilisant les commandes suivantes :
+```BASH
+git checkout nom_de_la_branche
+git fetch upstream DEV
+git merge upstream/DEV
+```
+
+**7. Création de Pull Requests**  
+Une fois le travail terminé sur une branche, le développeur la pousse vers le dépôt distant et crée une Pull Request vers la branche "DEV" du dépôt principal.
+
+**8. Revue de code**  
+Les autres développeurs passent en revue le code sur la Pull Request et fournissent des commentaires si nécessaire.
+
+**9. Fusion**  
+Après l'approbation de la Pull Request, elle peut être fusionnée dans la branche "DEV" du dépôt principal.
+
+> Remarques
+> Vous pouvez utiliser l'outil Github Desktop pour simplifier certaines des étapes du processus.
+> Il est important de respecter la convention de nommage des branches et de soigner la rédaction des messages de commit.
