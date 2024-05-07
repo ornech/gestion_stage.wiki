@@ -84,6 +84,20 @@ https://training.github.com/downloads/fr/github-git-cheat-sheet.pdf
 Documentation complète en Français:  
 https://git-scm.com/book/fr/v2
 
+## PHP
+**PDO Php Data Object**  
+PDO permet de créer une interface d'accès à une base de données sous la forme d'un objet PHP. Cela signifie que l'exécution des requêtes ou la récupération des données passeront par cet instance. Notez que vous devrez utiliser un [driver PDO spécifique](https://www.php.net/manual/fr/pdo.drivers.php) pour accéder à un type particulier de serveur de base de données. Pour notre cas ce sera mysql, qui est inclus par défaut.
+
+ - Connexion avec PDO : https://www.php.net/manual/fr/pdo.connections.php
+ - Requête préparée : https://www.php.net/manual/fr/pdo.prepared-statements.php
+ - Récupérer une ligne : https://www.php.net/manual/fr/pdostatement.fetch.php
+ - Récupérer un jeu de donnée: https://www.php.net/manual/fr/pdostatement.fetchall.php
+ - Mooc openclassroot sur PDO: https://openclassrooms.com/fr/courses/918836-concevez-votre-site-web-avec-php-et-mysql/914293-accedez-aux-donnees-en-php-avec-pdo  
+
+**Les class et objet PHP**
+ - Documentation: https://www.php.net/manual/fr/language.oop5.php
+ - Autre doc : https://www.w3schools.com/php/php_oop_classes_objects.asp
+
 ## Bootstrap
 Se familiariser avec [Bootstrap](https://getbootstrap.com/)
  - Formgroup
