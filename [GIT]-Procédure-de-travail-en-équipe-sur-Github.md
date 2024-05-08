@@ -1,10 +1,12 @@
-**1. Clonage du dépôt principal**  
-Chaque développeur clone le dépôt principal sur sa machine locale avec la commande suivante :
+> Note
+> Vous pouvez utiliser l'outil "Github Desktop" pour simplifier certaines des étapes de la précédure.
+
+**1. Clonage du dépôt distant**  
+Chaque développeur clone le dépôt distant sur sa machine locale avec la commande suivante :
 
 ```BASH
-git clone https://github.com/VOTRE_UTILISATEUR/gestion_stage
+git clone https://github.com/ornech/gestion_stage.git
 ```
-Remplacez "VOTRE_UTILISATEUR" par votre nom d'utilisateur Github.
 
 **2. Configuration initiale**  
 Une fois le clonage terminé, chaque développeur ajoute le dépôt principal en tant que remote sous le nom "upstream" en utilisant la commande suivante :
@@ -54,6 +56,5 @@ Les autres développeurs passent en revue le code sur la Pull Request et fournis
 **9. Fusion**  
 Après l'approbation de la Pull Request, elle peut être fusionnée dans la branche "DEV" du dépôt principal.
 
-> Remarques
-> Vous pouvez utiliser l'outil Github Desktop pour simplifier certaines des étapes du processus.
+
 > Il est important de respecter la convention de nommage des branches et de soigner la rédaction des messages de commit.
