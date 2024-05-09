@@ -1,5 +1,16 @@
 > Note
-> Vous pouvez utiliser l'outil "Github Desktop" pour simplifier certaines des étapes de la précédure.
+> Vous pouvez utiliser les outils "Github Desktop" ou "Gitkraken" pour simplifier certaines des étapes de la précédure.
+
+**Documentation GIT en Français**  
+https://git-scm.com/book/fr/v2
+
+**Aide mémoire**   
+Cliquez sur les différentes zones; Remisé, Espace de travail, dépot local, dépôt distant pour visualiser les actions possibles.    
+https://ndpsoftware.com/git-cheatsheet.html
+
+**Aide-mémoire GitHub**      
+https://training.github.com/downloads/fr/github-git-cheat-sheet.pdf
+
 
 **1. Clonage du dépôt distant**  
 Chaque développeur clone le dépôt distant sur sa machine locale avec la commande suivante :
