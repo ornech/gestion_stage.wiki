@@ -68,21 +68,6 @@ $password = "admin"
 - Créez un compte github
 - Téléchargez [Github Desktop](https://desktop.github.com/) ou [Gitkraken](https://www.gitkraken.com/)
 
-
-> :warning: IMPORTANT:  
-> Si vous récupérez la branche ```dev``` distante, votre branche ```dev``` local sera automatiquement écrasée. Vous devez donc impérativement travaillez sur une autre branche pour ne pas perdre votre travail.
-> Si vous récupérez une branche distante existante en local, votre branche local sera écrasée. Ne faite JAMAIS de ```fetch``` sur une branche en cours de développement. Vous perdrez également votre travail.
-
-Aide mémoire :  
-Cliquez sur les différentes zones; Remisé, Espace de travail, dépot local, dépôt distant pour visualiser les actions possibles.    
-https://ndpsoftware.com/git-cheatsheet.html
-
-Aide-mémoire GitHub:    
-https://training.github.com/downloads/fr/github-git-cheat-sheet.pdf
-
-Documentation complète en Français:  
-https://git-scm.com/book/fr/v2
-
 ## PHP
 **PDO Php Data Object**  
 PDO permet de créer une interface d'accès à une base de données sous la forme d'un objet PHP. Cela signifie que l'exécution des requêtes ou la récupération des données passeront par cet instance. Notez que vous devrez utiliser un [driver PDO spécifique](https://www.php.net/manual/fr/pdo.drivers.php) pour accéder à un type particulier de serveur de base de données. Pour notre cas ce sera mysql, qui est inclus par défaut.
