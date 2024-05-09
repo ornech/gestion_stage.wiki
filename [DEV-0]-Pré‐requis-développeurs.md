@@ -56,7 +56,7 @@ Exemple de configuration vhost sous Linux:
  * Vérrifiez depuis un navigateur que l'URL gestage.local soit accessible.
 
 ## Configuration Mariadb
-Créez et configurez une base de donnéer comme suit:
+Créez et configurez une base de données:
 $host = "localhost"  
 $db_name = "gestion_stage"  
 $username = "admin"  
@@ -64,17 +64,10 @@ $password = "admin"
 > NOTE  
 > Evitez de changer ces paramètres afin que les autres développeurs s'appuient sur cette configuration de test.
 
-## Configuration git
-Pour Windows téléchargez https://desktop.github.com/
+## Git et Github
+- Créez un compte github
+- Téléchargez [Github Desktop](https://desktop.github.com/) ou [Gitkraken](https://www.gitkraken.com/)
 
-Pour rappel:  
-Un commit est un instané de votre arborescence depuis un répertoire précis (le dépôt local). Faire un commit, revient prendre une photo de votre arborescence à un instant t. Si vous basculer d'une branche à l'autre, vous chargerez une arborescence tel qu'elle étaient lors du dernier commit de la branche en question. Ceci concerne également le contenu des fichiers.  
-
-> Règles concernant les commits:  
-> 1) Les commit seront toujours réalisés sur une branche dédiée à correspondant à un ```issue```
-> 2) Chaque commit sera passera par une "Pull request", c'est à dire une vérification
-> 3) Ne fait pas de commit de la branche ```DEV```.
-> 4) Considérez la branche ```DEV``` comme étant la base de travail la plus à jour. Vous devriez pouvoir faire un "Fetch all" (récupérer toutes les branches) quotidiennement sans que cela pose problème.
 
 > :warning: IMPORTANT:  
 > Si vous récupérez la branche ```dev``` distante, votre branche ```dev``` local sera automatiquement écrasée. Vous devez donc impérativement travaillez sur une autre branche pour ne pas perdre votre travail.
