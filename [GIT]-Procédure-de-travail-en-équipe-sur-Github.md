@@ -50,13 +50,23 @@ Pour chaque tâche, chaque développeur crée une nouvelle branche dédiée en u
 ```BASH
 git checkout -b nom_de_la_branche
 ```
-Remplacez "nom_de_la_branche" par un nom descriptif pour la branche.
+Remplacez "nom_de_la_branche" par un nom descriptif pour la branche.  
+> **IMPORTANT**   
+> Respectez la convention de nommage des branches. Elles doivent correspondre à un nom de tache ou d'issue.  
+
 
 **5. Travail individuel**  
-Les développeurs travaillent sur leur fonctionnalité ou correctif localement sur leur branche dédiée.
+ * Chaque développeur travaille sur une fonctionnalité ou correctif localement sur sa branche dédiée.
+ * Quand des modifications ont été apportés à un fichier
+ * Ajoutez le à la "stagging area" (zone de préparation pour un commit)
+  ```git add <fichier_sur_lequel_vous_travaillez>```  
+ * Faite des commits fréquents pour documenter votre progression et identifier les points de contrôle.
+  ```git commit <fichier_sur_lequel_vous_travaillez>``` 
 
 **6. :warning: Synchronisation régulière**  
-Pour éviter les conflits de fusion, les développeurs synchronisent **régulièrement** leur branche locale avec la branche "DEV" en utilisant les commandes suivantes :
+ * Pour éviter les conflits de fusion, chaque développeur devra travailler un des fichier différents
+ * Si des fichiers font référence à des fichiers en cours de développement, il faudra beaucoup communiquer et respecter la séquence de fusion.
+ * Synchronisez **régulièrement** votre branche locale avec la branche "DEV" en utilisant les commandes suivantes :
 ```BASH
 git checkout nom_de_la_branche
 git fetch upstream DEV
@@ -71,6 +81,3 @@ Les autres développeurs passent en revue le code sur la Pull Request et fournis
 
 **9. Fusion**  
 Après l'approbation de la Pull Request, elle peut être fusionnée dans la branche "DEV" du dépôt principal.
-
-
-> Il est important de respecter la convention de nommage des branches et de soigner la rédaction des messages de commit.
