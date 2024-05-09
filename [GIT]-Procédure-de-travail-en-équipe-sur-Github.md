@@ -7,13 +7,18 @@ https://git-scm.com/book/fr/v2
 **Aide mémoire**   
 Cliquez sur les différentes zones; Remisé, Espace de travail, dépot local, dépôt distant pour visualiser les actions possibles.    
 https://ndpsoftware.com/git-cheatsheet.html
+![image](https://github.com/ornech/gestion_stage/assets/101867500/2ac2094d-a14f-4252-a86e-4357fd1461bc)
+
+![image](https://github.com/ornech/gestion_stage/assets/101867500/a45eab9c-4428-4dda-96a2-acb8fd2d7bbe)
+
+![image](https://github.com/ornech/gestion_stage/assets/101867500/e7430033-2237-47c4-93ac-4bf3eddbcfe5)
 
 **Aide-mémoire GitHub**      
 https://training.github.com/downloads/fr/github-git-cheat-sheet.pdf
 
 
 **1. Clonage du dépôt distant**  
-Chaque développeur clone le dépôt distant sur sa machine locale avec la commande suivante :
+Chaque développeur clone le dépôt distant sur sa machine avec la commande suivante :
 
 ```BASH
 git clone https://github.com/ornech/gestion_stage.git
@@ -35,7 +40,7 @@ git checkout DEV
 git fetch upstream DEV
 git merge upstream/DEV
 ```
-* ```git checkout DEV```: Met à jour votre branche locale actuelle pour qu'elle corresponde à la branche "DEV".
+* ```git checkout DEV```: Basculer sur la branche "DEV".
 * ```git fetch upstream DEV```: Récupère les dernières modifications de la branche "DEV" du dépôt principal distant et les stocke localement.
 * ```git merge upstream/DEV```: Fusionne les modifications récupérées depuis la branche "DEV" du dépôt principal distant avec votre branche locale "DEV". Cela met à jour votre branche locale avec les derniers changements effectués par d'autres contributeurs.
 
