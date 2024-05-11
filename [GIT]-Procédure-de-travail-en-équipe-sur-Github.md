@@ -66,16 +66,9 @@ Remplacez "nom_de_la_branche" par un nom descriptif pour la branche.
   ```git commit <fichier_sur_lequel_vous_travaillez>``` 
 
 **6. :warning: Synchronisation régulière**  
- * Pour éviter les conflits de fusion, chaque développeur devra travailler un des fichier différents
- * Si des fichiers font référence à des fichiers en cours de développement, il faudra beaucoup communiquer et respecter la séquence de fusion.
- * Synchronisez **régulièrement** votre branche locale avec la branche "DEV" en utilisant les commandes suivantes :
-```BASH
-git fetch origin dev
-git checkout dev
-git merge ma_branche
-git push origin/dev
-```
-Voici le Worlflow à respecter:
+ * Pour éviter les conflits de fusion, chaque développeur devra suivre le workflow présenter ceci dessous
+ * Ce workflow impose de l'oganisation, de la préparation et une communication régulière et en continu.
+ * Voici le Worlflow à respecter:  
 ![image](https://github.com/ornech/gestion_stage/assets/101867500/e10c52bd-3dfd-41ef-ad39-7f1488d9096d)
 
 
