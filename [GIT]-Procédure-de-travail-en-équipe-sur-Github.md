@@ -21,10 +21,10 @@ https://training.github.com/downloads/fr/github-git-cheat-sheet.pdf
 Chaque développeur clone le dépôt distant sur sa machine avec la commande suivante :
 
 ```BASH
-git clone https://github.com/ornech/gestion_stage.git --branch DEV
+git clone https://github.com/ornech/gestion_stage.git --branch dev
 ```
  * La commande ```git clone``` crée un répertoire local portant le même nom que le dépôt distant.
-* L'option ```--branch DEV``` spécifie que la branche DEV du dépôt distant doit être clonée. Cela signifie que la branche DEV locale sera identique à la branche DEV distante.
+* L'option ```--branch dev``` spécifie que la branche DEV du dépôt distant doit être clonée. Cela signifie que la branche dev locale sera identique à la branche dev distante.
 
 **2. Configuration initiale**  
 Une fois le clonage terminé, chaque développeur ajoute le dépôt principal en tant que remote sous le nom "upstream" en utilisant la commande suivante :
