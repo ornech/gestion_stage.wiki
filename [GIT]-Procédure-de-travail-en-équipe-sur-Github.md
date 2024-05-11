@@ -70,10 +70,14 @@ Remplacez "nom_de_la_branche" par un nom descriptif pour la branche.
  * Si des fichiers font référence à des fichiers en cours de développement, il faudra beaucoup communiquer et respecter la séquence de fusion.
  * Synchronisez **régulièrement** votre branche locale avec la branche "DEV" en utilisant les commandes suivantes :
 ```BASH
-git checkout nom_de_la_branche
-git fetch upstream DEV
-git merge upstream/DEV
+git fetch origin dev
+git checkout dev
+git merge ma_branche
+git push origin/dev
 ```
+Voici le Worlflow à respecter:
+![image](https://github.com/ornech/gestion_stage/assets/101867500/e10c52bd-3dfd-41ef-ad39-7f1488d9096d)
+
 
 **7. Création de Pull Requests**  
 Une fois le travail terminé sur une branche, le développeur la pousse vers le dépôt distant et crée une Pull Request vers la branche "DEV" du dépôt principal.
