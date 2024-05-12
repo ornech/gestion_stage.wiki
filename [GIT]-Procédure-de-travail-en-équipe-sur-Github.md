@@ -16,8 +16,8 @@ https://git-scm.com/book/fr/v2/Git-distribu%C3%A9-Contribution-%C3%A0-un-projet
  * Utilisez la commande ``` git diff --check``` pour vérifiez que vous n'avez pas insérer les espaces ou tabulations. Git les interprétera comme une modificatin ce qui généra de la confusion pour les autres développeurs.
  * Ne codez pas un week-end entier sur cinq sujets différents pour les pousser dans une énorme validation (```commit```) le lundi matin.
  * Utilisez intelligement la zone d’indexation (Stagging area) pour segmenter votre travail: une validation = problème.
- * Si certaines modifications touchent au même fichier, essayez d’utiliser ```git add --patch```` pour indexer partiellement des fichiers (cette fonctionnalité est traitée au chapitre [Indexation interactive](https://git-scm.com/book/fr/v2/ch00/s_interactive_staging))
- * Vos messages de commit doivent débuter par titre d’au plus 50 caractères décrivant la modification, suivie d’une ligne vide, suivie d’une explication détaillée de plusieurs lignes au besoin.
+ * Si certaines modifications touchent au même fichier, essayez d’utiliser ```git add --patch``` pour indexer partiellement des fichiers (cette fonctionnalité est traitée au chapitre [Indexation interactive](https://git-scm.com/book/fr/v2/ch00/s_interactive_staging))
+ * Vos messages de vaidation (```commit```) doivent débuter par titre d’au plus 50 caractères décrivant la modification, suivie d’une ligne vide, suivie d’une explication détaillée de plusieurs lignes au besoin.
  * Suivez le workflow présenté plus bas.
 
 # Configuration initiale
