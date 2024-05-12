@@ -2,7 +2,7 @@
 Une vue est un fichier php qui contient une portion de code HTML visible par un utlisateur à un instant t. 
 
 **Exemple 1**  
-Notez que le paramètre action pointe vers un controlleur. De cette manière les données du formulaire seront traitées par celui-ci.
+Notez que le paramètre action pointe vers un controleur. De cette manière les données du formulaire seront traitées par celui-ci.
 ```HTML
 <H2> Création profil </H2>
 
@@ -38,6 +38,6 @@ require_once 'config/auth.php';
   }
 ?>
 ```
-Pour cet exemple la méthode qui à généré la requête devra renvoyer un objet ```$Profil``` qui contiendra les nom, prénom, email, etc ... C'est pour cette raison que l'on peut utiliser ```<?= $Profil->nom ?>``` dans cette vue pour accéder à la valeur ```nom``` de l'objet ```Profil```.
+Pour cet exemple la méthode qui a généré la requête devra renvoyer un objet ```$Profil``` qui contiendra les nom, prénom, email, etc ... C'est pour cette raison que l'on peut utiliser ```<?= $Profil->nom ?>``` dans cette vue pour accéder à la valeur ```nom``` de l'objet ```Profil```.
 
 
