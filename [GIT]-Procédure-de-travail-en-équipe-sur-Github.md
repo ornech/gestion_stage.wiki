@@ -31,24 +31,25 @@ git clone https://github.com/ornech/gestion_stage.git --branch dev
 ![image](https://github.com/ornech/gestion_stage/assets/101867500/90819d64-f8d8-461a-8382-911b94c08078)
 
  * La commande ```git clone``` crée un répertoire local portant le même nom que le dépôt distant.
-* L'option ```--branch dev``` spécifie que la branche DEV du dépôt distant doit être clonée. Cela signifie que la branche dev locale sera identique à la branche dev distante.
+ * L'option ```--branch dev``` spécifie que la branche DEV du dépôt distant doit être clonée. Cela signifie que la branche dev locale sera identique à la branche dev distante.
 
 **2. Création de branches dédiées**  
 Pour chaque tâche, chaque développeur crée une nouvelle branche dédiée en utilisant la commande suivante :
 ```BASH
 git checkout -b nom_de_la_branche
 ```
-Remplacez "nom_de_la_branche" par un nom descriptif pour la branche.  
+Remplacez "nom_de_la_branche" par un nom de branche cohérent.  
 > **IMPORTANT**   
-> Respectez la convention de nommage des branches. Elles doivent correspondre à un nom de tache ou d'issue.  
+> Respectez la convention de nommage des branches. Ces noms doivent correspondre à un nom d'une tache ou d'un issue avec son numéro précédé d'un #.  
 
 
 **3. Travail individuel**  
- * Chaque développeur travaille sur une fonctionnalité ou correctif en local sur sa branche dédiée.
- * Faire un ```git fetch``` régulièrement pour récupérer les dernières modifications de la branche distante.
- * Quand vos modifications ont été réalisées, ajoutez le ou es fichiers à la "stagging area" (zone d'indexation)
-  ```git add <fichier_sur_lequel_vous_travaillez>```. Au besoin pensez à l'indexation partielle.
- * Effectuer ```git merge``` lorsque vous êtes prêt à intégrer vos changements dans la copie de la branche distante en locale
+ * Chaque développeur travaille sur une fonctionnalité ou un correctif à la fois, en local et sur une branche dédiée.
+ * Faite un ```git fetch``` régulièrement pour récupérer les dernières modifications de la branche dev distante.
+ * Quand vos modifications ont été réalisées, ajoutez le ou les fichiers modifiés à la "stagging area" (zone d'indexation)
+  ```git add <fichier_modifié>```. Au besoin pensez à l'indexation partielle.
+ * Effectuez ```git merge``` lorsque vous êtes prêt à intégrer vos changements dans votre copie local de la branche dev distante.
+ * Vérifiez que votre modification fonctionne toujours correctement
  * Faite un ```git commit``` pour valider vos diffications
  * Une fois les dernières vérifications vérifiées et validées, faite un ```git push``` pour mettre à jour la branche distante avec vos modifications locales.
 
