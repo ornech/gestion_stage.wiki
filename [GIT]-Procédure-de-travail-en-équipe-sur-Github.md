@@ -54,7 +54,8 @@ Remplacez "nom_de_la_branche" par un nom descriptif pour la branche.
  * Pour éviter les conflits de fusion, chaque développeur devra suivre le workflow présenter ceci dessous
  * Ce workflow impose de l'oganisation, de la préparation et une communication régulière et en continu.
  * Voici le Worlflow à respecter:  
-![image](https://github.com/ornech/gestion_stage/assets/101867500/e10c52bd-3dfd-41ef-ad39-7f1488d9096d)
+![image](https://github.com/ornech/gestion_stage/assets/101867500/5787733d-28a4-4e06-8c43-9ebdb2be8cba)
+
 
 
 **5. Création de Pull Requests**  
