@@ -1,5 +1,5 @@
 > Note
-> Vous pouvez utiliser les outils "Github Desktop" ou "Gitkraken" pour simplifier certaines des étapes de la précédure.
+> Utiliser les outils "Github Desktop" ou "Gitkraken" pour simplifier certaines des étapes de la précédure.
 
 **Documentation GIT en Français**  
 https://git-scm.com/book/fr/v2
@@ -7,13 +7,6 @@ https://git-scm.com/book/fr/v2
 **Aide mémoire**   
 Cliquez sur les différentes zones; Remisé, Espace de travail, dépot local, dépôt distant pour visualiser les actions possibles.    
 https://ndpsoftware.com/git-cheatsheet.html
-![image](https://github.com/ornech/gestion_stage/assets/101867500/2ac2094d-a14f-4252-a86e-4357fd1461bc)
-
-![image](https://github.com/ornech/gestion_stage/assets/101867500/a45eab9c-4428-4dda-96a2-acb8fd2d7bbe)
-
-![image](https://github.com/ornech/gestion_stage/assets/101867500/e7430033-2237-47c4-93ac-4bf3eddbcfe5)
-
-**Aide-mémoire GitHub**      
 https://training.github.com/downloads/fr/github-git-cheat-sheet.pdf
 
 
