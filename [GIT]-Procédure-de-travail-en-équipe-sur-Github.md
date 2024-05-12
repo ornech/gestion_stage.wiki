@@ -58,6 +58,7 @@ Remplacez "nom_de_la_branche" par un nom de branche cohérent.
  > * Ce workflow impose de l'organisation, de la préparation et une communication régulière entre les développeurs.
  >  Voici le Worlflow à respecter:  
  > ![image](https://github.com/ornech/gestion_stage/assets/101867500/4cfae1b5-4e9a-4f8a-8cdc-db392bab99ca)
+ > [source](//www.plantuml.com/plantuml/png/fP31QiCm38RlVWhXUruWZ96DmQvZXzqTMqiCIkp6Sj-fpz4NQuG8f11wQ4zH_k-N-71Ns2rS9p8chqFqCRkPuJFru8fyZ4z4w3cckO3zkbvoOlYEFDRUIaN7k-KFYXvNfeCnMe7c7UHi2qDa-4Vsev7_jqPYJITS1fHKohe6Id8jutP9LdHguHVF5I4W-1JmWFyvYi69lPJ8WVsfHB3WgM9XkvTJxRsU9XlQAIfvBAdmM5BvCv8llc27SwWJtG00)
 
 **4. Création de Pull Requests**  
 Une fois son travail terminé sur sa branche dédiée, le développeur fusionne et pousse son travail vers le dépôt distant. Cela va créer une ```Pull Request```.
