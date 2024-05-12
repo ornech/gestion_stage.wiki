@@ -66,4 +66,4 @@ Une fois le travail terminé sur une branche, le développeur la pousse vers le 
 Les autres développeurs passent en revue le code de la Pull Request et fournissent des commentaires si nécessaire. Elle sera valider une fois ce processus passé.
 
 **6. Fusion**  
-Après l'approbation de la Pull Request, la branche dev est fusionnée au dépôt distant. Les autres développeurs peuvent alors récupérer la dernière version validée avec un ```git fetch```.
+Après l'approbation de la Pull Request, la branche dev sera fusionnée au dépôt distant. Les autres développeurs pourront alors récupérer la dernière version de la branche ```dev``` avec ```git fetch```.
