@@ -1,9 +1,9 @@
 **Rôle**  
 Le contrôleur agit comme un intermédiaire entre une vue et un modèle.  
 
-Un contrôleur à une double fonction:
+Un contrôleur a une double fonction:
  - Il est utilisé pour récupérer et traiter des données en provenance d'un formulaire.
- - Il instancie Une classes présentes dans les modèles
+ - Il instancie une classe présente dans un modèle
 
 On utilisera les controleurs comme destination d'un formulaire:
 ```HTML
@@ -19,10 +19,10 @@ session_start();
 // Fichier qui vérifie si l'utilisateur est connecté
 require_once '../config/auth.php';
 
-// Inclus le fichier où la connection à la base de données est définie
+// Inclu le fichier où la connection à la base de données est définie
 require_once '../config/db_connection.php';
 
-// Inclus le model ou la classe Profil est définie
+// Inclu le modele où la "class Profil" est définie
 require_once '../model/Profil.php';
 
 // Vérifie si le bouton de 'submit' du formulaire a été cliqué
