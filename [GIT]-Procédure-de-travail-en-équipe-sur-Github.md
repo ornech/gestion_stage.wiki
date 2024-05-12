@@ -6,8 +6,11 @@ https://git-scm.com/book/fr/v2
 
 **Aide mémoire**   
 Cliquez sur les différentes zones; Remisé, Espace de travail, dépot local, dépôt distant pour visualiser les actions possibles.    
-https://ndpsoftware.com/git-cheatsheet.html
+https://ndpsoftware.com/git-cheatsheet.html  
 https://training.github.com/downloads/fr/github-git-cheat-sheet.pdf
+
+** Git distribué - Contribution à un projet**  
+https://git-scm.com/book/fr/v2/Git-distribu%C3%A9-Contribution-%C3%A0-un-projet
 
 
 **1. Clonage du dépôt distant**  
