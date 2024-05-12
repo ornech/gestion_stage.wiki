@@ -1,6 +1,6 @@
 | :warning: IMPORTANT          |
 |:---------------------------|
-| L'ensemble de ces technologies sont utilisées dans le projet. Vous devez donc être capable de les manupulier à minima |
+| L'ensemble de ces technologies sont utilisées dans le projet. Vous devez donc être capable de les manipuler à minima |
 
 1. Un Serveur HTTP (Apache2)
 2. Un serveur SQL (Mariadb)
@@ -24,14 +24,14 @@ Exemple de configuration vhost sous Linux:
     </Directory>
 </VirtualHost>
 ```
-**Pour Xamps sous Windows**  
-* Ouvrez le panneau de configuration XAMPP et démarrez le serveur Apache.
+**WAMP sous Windows**  
+* Ouvrez le panneau de configuration WAMP et démarrez le serveur Apache.
 * Ouvrez le fichier de configuration Apache C :\xampp\apache\conf\httpd.conf. 
 * Faites défiler vers le bas jusqu'à la section intitulée ```# Virtual Hostss```. 
 * Décommentez la ligne suivante en supprimant le # au début de la ligne : ```#Include conf/extra/httpd-vhosts.conf``` 
 * Enregistrez les modifications dans le fichier ```httpd.conf```. 
 * Ouvrez le fichier de configuration de l'hôte virtuel xampp\apache\conf\extra\httpd-vhosts.conf. 
-* Ajoutez un nouveau hôte virtuel. 
+* Ajoutez un nouvel hôte virtuel. 
 ```
 <VirtualHost *:80>
     ServerName gestage.local
@@ -53,7 +53,7 @@ Exemple de configuration vhost sous Linux:
 ```
  * Enregistrez les modifications apportées au fichier hosts et fermez-le. 
  * Redémarrez le serveur Apache depuis le panneau de configuration XAMPP. V
- * Vérrifiez depuis un navigateur que l'URL gestage.local soit accessible.
+ * Vérifiez depuis un navigateur que l'URL gestage.local soit accessible.
 
 ## Configuration Mariadb
 Créez et configurez une base de données:
@@ -70,7 +70,7 @@ $password = "admin"
 
 ## PHP
 **PDO Php Data Object**  
-PDO permet de créer une interface d'accès à une base de données sous la forme d'un objet PHP. Cela signifie que l'exécution des requêtes ou la récupération des données passeront par cet instance. Notez que vous devrez utiliser un [driver PDO spécifique](https://www.php.net/manual/fr/pdo.drivers.php) pour accéder à un type particulier de serveur de base de données. Pour notre cas ce sera mysql, qui est inclus par défaut.
+PDO permet de créer une interface d'accès à une base de données sous la forme d'un objet PHP. Cela signifie que l'exécution des requêtes ou la récupération des données passeront par cette instance. Notez que vous devrez utiliser un [driver PDO spécifique](https://www.php.net/manual/fr/pdo.drivers.php) pour accéder à un type particulier de serveur de base de données. Pour notre cas ce sera mysql, qui est inclus par défaut.
 
  - Connexion avec PDO : https://www.php.net/manual/fr/pdo.connections.php
  - Requête préparée : https://www.php.net/manual/fr/pdo.prepared-statements.php
