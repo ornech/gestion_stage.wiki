@@ -9,7 +9,7 @@ Cliquez sur les différentes zones; Remisé, Espace de travail, dépot local, d�
 https://ndpsoftware.com/git-cheatsheet.html  
 https://training.github.com/downloads/fr/github-git-cheat-sheet.pdf
 
-** Git distribué - Contribution à un projet**  
+**Git distribué - Contribution à un projet**  
 https://git-scm.com/book/fr/v2/Git-distribu%C3%A9-Contribution-%C3%A0-un-projet
 
 
