@@ -1,13 +1,13 @@
 **Les modèles**
 1) Les modèles sont stockés dans le répertoire "modele" à la racine du projet contient.
-2) Les modèles sont uniquement chargés de construire les réquêtes SQL et de les transmettre via PDO au serveur SQL.
+2) Les modèles sont uniquement chargés de construire les requêtes SQL et de les transmettre via PDO au serveur SQL.
 3) Chaque fichier php de ce dossier contient une classe qui permet de réaliser un CRUD
 
 **Déclaration de la classe ```Profil``` commenté**  
-La classe contient des paramètres utile aux différentes méthode de la classe 
+La classe contient des paramètres utiles aux différentes méthodes de la classe 
  - $conn qui correspond à un objet PDO qui ouvre une connection avec le serveur de base de données. $conn est défini dans le fichier config/db_connection.php
  - $table_name fait référence à la table sur laquelle on va exécuter nos requêtes SQL
- - D'autres paramatres utiles aux différentes méthode de la classe
+ - D'autres paramêtres utiles aux différentes méthode de la classe
 
 ```php
 
@@ -72,7 +72,7 @@ voir https://www.php.net/manual/fr/pdo.prepare.php
 ```php
     $stmt->execute();
 ```
-Exécute une requête préparé  
+Exécute une requête préparée  
 voir https://www.php.net/manual/fr/pdostatement.execute.php
 
 ```php
