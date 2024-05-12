@@ -27,6 +27,8 @@ Chaque développeur clone le dépôt distant sur sa machine avec la commande sui
 ```BASH
 git clone https://github.com/ornech/gestion_stage.git --branch dev
 ```
+![image](https://github.com/ornech/gestion_stage/assets/101867500/90819d64-f8d8-461a-8382-911b94c08078)
+
  * La commande ```git clone``` crée un répertoire local portant le même nom que le dépôt distant.
 * L'option ```--branch dev``` spécifie que la branche DEV du dépôt distant doit être clonée. Cela signifie que la branche dev locale sera identique à la branche dev distante.
 
