@@ -44,26 +44,25 @@ Remplacez "nom_de_la_branche" par un nom descriptif pour la branche.
 
 
 **3. Travail individuel**  
- * Chaque développeur travaille sur une fonctionnalité ou correctif localement sur sa branche dédiée.
- * Quand des modifications ont été apportés à un fichier
- * Ajoutez le à la "stagging area" (zone de préparation pour un commit)
-  ```git add <fichier_sur_lequel_vous_travaillez>```  
- * Faite des commits fréquents pour documenter votre progression et identifier les points de contrôle.
-  ```git commit <fichier_sur_lequel_vous_travaillez>``` 
+ * Chaque développeur travaille sur une fonctionnalité ou correctif en local sur sa branche dédiée.
+ * Faire un ```git fetch``` régulièrement pour récupérer les dernières modifications de la branche distante.
+ * Quand vos modifications ont été réalisées, ajoutez le ou es fichiers à la "stagging area" (zone d'indexation)
+  ```git add <fichier_sur_lequel_vous_travaillez>```. Au besoin pensez à l'indexation partielle.
+ * Effectuer ```git merge``` lorsque vous êtes prêt à intégrer vos changements dans la copie de la branche distante en locale
+ * Faite un ```git commit``` pour valider vos diffications
+ * Une fois les dernières vérifications vérifiées et validées, faite un ```git push``` pour mettre à jour la branche distante avec vos modifications locales.
 
-**4. :warning: Synchronisation régulière**  
- * Pour éviter les conflits de fusion, chaque développeur devra suivre le workflow présenter ceci dessous
- * Ce workflow impose de l'oganisation, de la préparation et une communication régulière et en continu.
- * Voici le Worlflow à respecter:  
-![image](https://github.com/ornech/gestion_stage/assets/101867500/5787733d-28a4-4e06-8c43-9ebdb2be8cba)
+ > :warning: Synchronisation régulière**  
+ > * Pour éviter les conflits de fusion, chaque développeur devra suivre le workflow présenter ceci dessous
+ > * Ce workflow impose de l'organisation, de la préparation et une communication régulière entre les développeur.
+ >  Voici le Worlflow à respecter:  
+ > ![image](https://github.com/ornech/gestion_stage/assets/101867500/5787733d-28a4-4e06-8c43-9ebdb2be8cba)
 
-
-
-**5. Création de Pull Requests**  
+**4. Création de Pull Requests**  
 Une fois le travail terminé sur une branche, le développeur la pousse vers le dépôt distant son travail. Cela va créer une Pull Request qui devra être valiser avant d'aller plus loin.
 
-**8. Revue de code**  
+**5. Revue de code**  
 Les autres développeurs passent en revue le code de la Pull Request et fournissent des commentaires si nécessaire. Elle sera valider une fois ce processus passé.
 
-**9. Fusion**  
+**6. Fusion**  
 Après l'approbation de la Pull Request, la branche dev est fusionnée au dépôt distant. Les autres développeurs peuvent alors récupérer la dernière version validée avec un ```git fetch```.
