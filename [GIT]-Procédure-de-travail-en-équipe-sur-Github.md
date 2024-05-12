@@ -12,6 +12,7 @@ https://training.github.com/downloads/fr/github-git-cheat-sheet.pdf
 **Git distribué - Contribution à un projet**  
 https://git-scm.com/book/fr/v2/Git-distribu%C3%A9-Contribution-%C3%A0-un-projet
 
+# Configuration initiale
 
 **1. Clonage du dépôt distant**  
 Chaque développeur clone le dépôt distant sur sa machine avec la commande suivante :
