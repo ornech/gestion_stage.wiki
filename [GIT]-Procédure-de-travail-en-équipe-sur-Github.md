@@ -44,7 +44,9 @@ Remplacez "nom_de_la_branche" par un nom de branche cohérent.
 
 
 **3. Travail individuel**  
- * Chaque développeur travaille sur une fonctionnalité ou un correctif à la fois, en local et sur une branche dédiée.
+ * Chaque développeur travaille sur une fonctionnalité ou un correctif à la fois, en local et sur une branche dédiée. ```git checkout -b "nom branche"``` . Si vous utilisez GitKraken , Remote -> Open my issues -> Sélectionnez l'issue sur lequel vous travaillez -> Créez une branche à partir de cet issue. 
+![image](https://github.com/ornech/gestion_stage/assets/101867500/ca70330f-7a28-4015-8450-309f8de99493)
+
  * Quand vos modifications ont été réalisées, ajoutez le ou les fichiers modifiés à la "stagging area" (zone d'indexation)
   ```git add <fichier_modifié>```. Au besoin pensez à l'indexation partielle.
  * Faite les dernières vérifications. 
