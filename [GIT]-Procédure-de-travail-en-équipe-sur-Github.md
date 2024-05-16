@@ -45,13 +45,14 @@ Remplacez "nom_de_la_branche" par un nom de branche cohérent.
 
 **3. Travail individuel**  
  * Chaque développeur travaille sur une fonctionnalité ou un correctif à la fois, en local et sur une branche dédiée.
- * Faite un ```git fetch``` régulièrement pour récupérer les dernières modifications de la branche dev distante.
  * Quand vos modifications ont été réalisées, ajoutez le ou les fichiers modifiés à la "stagging area" (zone d'indexation)
   ```git add <fichier_modifié>```. Au besoin pensez à l'indexation partielle.
- * Effectuez ```git merge``` lorsque vous êtes prêt à intégrer vos changements dans votre copie locale de la branche dev distante.
- * Vérifiez que votre modification fonctionne toujours correctement
- * Faite un ```git commit``` pour valider vos modifications
- * Une fois les dernières vérifications validées, faites un ```git push``` pour mettre à jour la branche distante avec vos modifications locales.
+ * Faite les dernières vérifications. 
+ * Valider vos modification avec ```git commit -m "un titre, un saut de ligne et une desciption claire et précise"``` 
+ * Poussez votre commit sur le serveur ```git push``` pour mettre à jour la branche distante.
+ * Les autres collaborateur récupèrent et bascule sur votre branche, 
+ * Les tests sont effectuées et les observations 
+ * Quand le commit est conforme aux attentes et validé par l'équipe, faite une ```pull requet``` depuis Github.
 
  > :warning: Synchronisation régulière**  
  > * Pour éviter les conflits de fusion, chaque développeur devra suivre le workflow présenter ci-dessous
