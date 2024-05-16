@@ -44,17 +44,20 @@ Remplacez "nom_de_la_branche" par un nom de branche cohérent.
 
 
 **3. Travail individuel**  
- * Chaque développeur travaille sur une fonctionnalité ou un correctif à la fois, en local et sur une branche dédiée. ```git checkout -b "nom branche"``` . Si vous utilisez GitKraken , Remote -> Open my issues -> Sélectionnez l'issue sur lequel vous travaillez -> Créez une branche à partir de cet issue. 
+Chaque développeur travaille sur une fonctionnalité ou un correctif à la fois, 
+ * Si vous utilisez GitKraken (fortement recommendé) : 
+  - Remote -> Open my issues -> Sélectionnez une issue qui vous a été assignée et su laquel vous allez travailler 
+  - Créez une branche à partir de cet issue.  
 ![image](https://github.com/ornech/gestion_stage/assets/101867500/ca70330f-7a28-4015-8450-309f8de99493)
-
- * Quand vos modifications ont été réalisées, ajoutez le ou les fichiers modifiés à la "stagging area" (zone d'indexation)
+ * Sinon faite un ``git checkout -b "nom branche"``` .  
+ * Travaillez sur votre issue 
+ * Une fois le travail, potentiellement terminé, ajoutez le ou les fichiers modifiés à la "stagging area" (zone d'indexation)
   ```git add <fichier_modifié>```. Au besoin pensez à l'indexation partielle.
- * Faite les dernières vérifications. 
  * Valider vos modification avec ```git commit -m "un titre, un saut de ligne et une desciption claire et précise"``` 
- * Poussez votre commit sur le serveur ```git push``` pour mettre à jour la branche distante.
- * Les autres collaborateur récupèrent et bascule sur votre branche, 
- * Les tests sont effectuées et les observations 
- * Quand le commit est conforme aux attentes et validé par l'équipe, faite une ```pull requet``` depuis Github.
+ * Poussez votre branche vers le serveur ```git push```.
+ * Les autres collaborateurs récupèrent et basculent sur votre branche, 
+ * Les tests sont effectuées et des observations sont faites si des erreurs remontent
+ * Quand le commit est conforme aux attentes de l'issue : faite une ```pull requet``` depuis Github.
 
  > :warning: Synchronisation régulière**  
  > * Pour éviter les conflits de fusion, chaque développeur devra suivre le workflow présenter ci-dessous
