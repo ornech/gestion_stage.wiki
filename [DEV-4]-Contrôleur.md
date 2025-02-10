@@ -58,3 +58,7 @@ if(isset($_POST['submit'])) {
 
 > **NOTE IMPORTANTE   
 > Dans certains cas, l'instanciation se fait directement dans le fichier ```router.php```. C'est du cas par cas. Si cela est possible, il faudra favoriser les instanciations depuis un controleur**. 
+
+## Create user controller :
+Voici l'organigramme du contrôleur de la création d'un utilisateur
+![image](https://github.com/user-attachments/assets/c4a8b70a-e59d-436d-8338-5e5cea850336)
